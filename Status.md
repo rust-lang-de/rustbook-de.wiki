@@ -1,0 +1,78 @@
+# Status
+
+Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
+Falls ihr mit der Übersetzung einer Seite beginnt,
+dann tragt euch bitte mit einem Link zu eurem Repo ein.
+
+- [x] Einführung ~ [panicbit](https://github.com/panicbit/rustbook-de)
+- [ ] Erste Schritte 
+
+    - [ ] Rust installieren
+    - [ ] Hallo Welt
+    - [ ] Hallo Cargo
+- [ ] [Lerne Rust]
+    - [ ] Ratespiel
+    - [ ] Speisende Philosophen
+    - [ ] Rust in anderen Sprachen
+- [ ] Effektives Rust
+    - [ ] Der Stack und der Heap
+    - [ ] Testen
+    - [ ] Bedingte Kompilierung
+    - [ ] Dokumentation
+    - [ ] Iteratoren
+    - [ ] Nebenläufigkeit
+    - [ ] Fehlerbehandlung
+    - [ ] Garantien Wählen
+    - [ ] FFI
+    - [ ] Borrow und AsRef
+    - [ ] Release Kanäle
+- [ ] Syntax und Semantik
+    - [ ] Variablenbindung
+    - [ ] Funktionen
+    - [ ] Primitive Typen
+    - [ ] Kommentare
+    - [ ] if
+    - [ ] Schleifen
+    - [ ] Besitz
+    - [ ] Referenzen und Ausleihen
+    - [ ] Lebzeiten
+    - [ ] Veränderbarkeit
+    - [ ] Structs
+    - [ ] Enums
+    - [ ] Match
+    - [ ] Muster
+    - [ ] Methodensyntax
+    - [ ] Vektoren
+    - [ ] Strings
+    - [ ] Generics
+    - [ ] Traits
+    - [ ] Drop
+    - [ ] if let
+    - [ ] Trait Objekte
+    - [ ] Closures
+    - [ ] Universal Function Call Syntax
+    - [ ] Crates und Module
+    - [ ] `const` und `static`
+    - [ ] Attribute
+    - [ ] `type` Aliase
+    - [ ] Zwischen typen umwandeln
+    - [ ] Assoziierte Typen
+    - [ ] Größenlose Typen
+    - [ ] Operatoren und Überladen
+    - [ ] Deref Umwandlung
+    - [ ] Makros
+    - [ ] Raw Zeiger
+    - [ ] `unsafe`
+- [ ] Nightly Rust
+    - [ ] Compiler Plugins
+    - [ ] Inline Assembly
+    - [ ] `no_stdlib`
+    - [ ] Intrinsics
+    - [ ] Lang items
+    - [ ] Fortgeschrittenes Linken
+    - [ ] Benchmark Tests
+    - [ ] Box Syntax und Muster
+    - [ ] Slice Muster
+    - [ ] Assoziierte Konstanten
+- [ ] Glossar
+- [ ] Akademische Forschung
