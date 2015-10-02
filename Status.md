@@ -1,8 +1,8 @@
 # Status
 
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
-Falls ihr mit der Übersetzung einer Seite beginnt,
-dann tragt euch bitte mit einem Link zu eurem Repo ein.
+Falls du mit der Übersetzung einer Seite beginnen möchtest,
+dann trage dich bitte mit einem Link zu deinem Repo ein.
 
 - [x] Einführung ~ [panicbit](https://github.com/panicbit/rustbook-de)
 - [x] Erste Schritte ~ [panicbit](https://github.com/panicbit/rustbook-de)
