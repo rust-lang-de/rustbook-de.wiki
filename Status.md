@@ -14,8 +14,8 @@ dann tragt euch bitte mit einem Link zu eurem Repo ein.
     - [x] Ratespiel ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
-- [ ] Effektives Rust
-    - [ ] Der Stack und der Heap
+- [ ] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
+    - [ ] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [ ] Testen
     - [ ] Bedingte Kompilierung
     - [ ] Dokumentation
