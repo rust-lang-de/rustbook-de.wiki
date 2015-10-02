@@ -1,5 +1,3 @@
-# Status
-
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 Falls du mit der Übersetzung einer Seite beginnen möchtest,
 dann trage dich bitte mit einem Link zu deinem Repo ein.
