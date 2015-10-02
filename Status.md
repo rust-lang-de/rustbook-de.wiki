@@ -26,7 +26,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [ ] Release Kanäle
 - [x] Syntax und Semantik ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [x] Variablenbindung ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [ ] Funktionen
+    - [ ] Funktionen ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [x] Primitive Typen ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Kommentare
     - [ ] if
