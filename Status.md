@@ -13,8 +13,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
 - [ ] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Testen
+    - [x] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
+    - [ ] Testen ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [ ] Bedingte Kompilierung
     - [ ] Dokumentation
     - [ ] Iteratoren
