@@ -8,7 +8,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Rust installieren ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [x] Hallo Welt ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [x] Hallo Cargo ~ [panicbit](https://github.com/panicbit/rustbook-de)
-- [x] [Lerne Rust] ~ [panicbit](https://github.com/panicbit/rustbook-de)
+- [x] Lerne Rust ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [x] Ratespiel ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
