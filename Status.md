@@ -5,13 +5,13 @@ Falls ihr mit der Übersetzung einer Seite beginnt,
 dann tragt euch bitte mit einem Link zu eurem Repo ein.
 
 - [x] Einführung ~ [panicbit](https://github.com/panicbit/rustbook-de)
-- [ ] Erste Schritte 
+- [x] Erste Schritte ~ [panicbit](https://github.com/panicbit/rustbook-de)
 
-    - [ ] Rust installieren
-    - [ ] Hallo Welt
-    - [ ] Hallo Cargo
-- [ ] [Lerne Rust]
-    - [ ] Ratespiel
+    - [x] Rust installieren ~ [panicbit](https://github.com/panicbit/rustbook-de)
+    - [x] Hallo Welt ~ [panicbit](https://github.com/panicbit/rustbook-de)
+    - [x] Hallo Cargo ~ [panicbit](https://github.com/panicbit/rustbook-de)
+- [x] [Lerne Rust] ~ [panicbit](https://github.com/panicbit/rustbook-de)
+    - [x] Ratespiel ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
 - [ ] Effektives Rust
@@ -26,10 +26,10 @@ dann tragt euch bitte mit einem Link zu eurem Repo ein.
     - [ ] FFI
     - [ ] Borrow und AsRef
     - [ ] Release Kanäle
-- [ ] Syntax und Semantik
-    - [ ] Variablenbindung
+- [x] Syntax und Semantik ~ [panicbit](https://github.com/panicbit/rustbook-de)
+    - [x] Variablenbindung ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Funktionen
-    - [ ] Primitive Typen
+    - [x] Primitive Typen ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Kommentare
     - [ ] if
     - [ ] Schleifen
