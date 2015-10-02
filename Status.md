@@ -12,9 +12,9 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Ratespiel ~ [panicbit](https://github.com/panicbit/rustbook-de)
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
-- [ ] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
+- [x] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [x] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Testen ~ [hoodie](https://github.com/hoodie/rustbook-de)
+    - [x] Testen ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [ ] Bedingte Kompilierung
     - [ ] Dokumentation
     - [ ] Iteratoren
