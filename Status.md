@@ -2,21 +2,21 @@ Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 Falls du mit der Übersetzung einer Seite beginnen möchtest,
 dann trage dich bitte mit einem Link zu deinem Repo ein.
 
-- [x] Einführung ~ [panicbit](https://github.com/panicbit/rustbook-de)
-- [x] Erste Schritte ~ [panicbit](https://github.com/panicbit/rustbook-de)
+- [x] Einführung ~ [panicbit]
+- [x] Erste Schritte ~ [panicbit]
 
-    - [x] Rust installieren ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Hallo Welt ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Hallo Cargo ~ [panicbit](https://github.com/panicbit/rustbook-de)
-- [x] Lerne Rust ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Ratespiel ~ [panicbit](https://github.com/panicbit/rustbook-de)
+    - [x] Rust installieren ~ [panicbit]
+    - [x] Hallo Welt ~ [panicbit]
+    - [x] Hallo Cargo ~ [panicbit]
+- [x] Lerne Rust ~ [panicbit]
+    - [x] Ratespiel ~ [panicbit]
     - [ ] Speisende Philosophen
     - [ ] Rust in anderen Sprachen
-- [x] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [x] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [x] Testen ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Bedingte Kompilierung ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Dokumentation ~ [hoodie](https://github.com/hoodie/rustbook-de)
+- [x] Effektives Rust ~ [hoodie]
+    - [x] Der Stack und der Heap ~ [hoodie]
+    - [x] Testen ~ [hoodie]
+    - [ ] Bedingte Kompilierung ~ [hoodie]
+    - [ ] Dokumentation ~ [hoodie]
     - [ ] Iteratoren
     - [ ] Nebenläufigkeit
     - [ ] Fehlerbehandlung
@@ -24,10 +24,10 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [ ] FFI
     - [ ] Borrow und AsRef
     - [ ] Release Kanäle
-- [x] Syntax und Semantik ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Variablenbindung ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Funktionen ~ [panicbit](https://github.com/panicbit/rustbook-de)
-    - [x] Primitive Typen ~ [panicbit](https://github.com/panicbit/rustbook-de)
+- [x] Syntax und Semantik ~ [panicbit]
+    - [x] Variablenbindung ~ [panicbit]
+    - [x] Funktionen ~ [panicbit]
+    - [x] Primitive Typen ~ [panicbit]
     - [ ] Kommentare
     - [ ] if
     - [ ] Schleifen
@@ -74,3 +74,6 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [ ] Assoziierte Konstanten
 - [ ] Glossar
 - [ ] Akademische Forschung
+
+[panicbit]: https://github.com/panicbit/rustbook-de
+[hoodie]: https://github.com/hoodie/rustbook-de
