@@ -15,8 +15,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 - [x] Effektives Rust ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [x] Der Stack und der Heap ~ [hoodie](https://github.com/hoodie/rustbook-de)
     - [x] Testen ~ [hoodie](https://github.com/hoodie/rustbook-de)
-    - [ ] Bedingte Kompilierung
-    - [ ] Dokumentation
+    - [ ] Bedingte Kompilierung [hoodie](https://github.com/hoodie/rustbook-de)
+    - [ ] Dokumentation [hoodie](https://github.com/hoodie/rustbook-de)
     - [ ] Iteratoren
     - [ ] Nebenläufigkeit
     - [ ] Fehlerbehandlung
