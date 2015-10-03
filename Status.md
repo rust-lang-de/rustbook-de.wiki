@@ -29,8 +29,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Funktionen ~ [panicbit]
     - [x] Primitive Typen ~ [panicbit]
     - [x] Kommentare ~ [panicbit]
-    - [ ] if
-    - [ ] Schleifen
+    - [ ] if ~ [panicbit]
+    - [ ] Schleifen ~ [panicbit]
     - [ ] Besitz
     - [ ] Referenzen und Ausleihen
     - [ ] Lebzeiten
