@@ -28,7 +28,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Variablenbindung ~ [panicbit]
     - [x] Funktionen ~ [panicbit]
     - [x] Primitive Typen ~ [panicbit]
-    - [ ] Kommentare
+    - [ ] Kommentare ~ [panicbit]
     - [ ] if
     - [ ] Schleifen
     - [ ] Besitz
