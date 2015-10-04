@@ -9,5 +9,7 @@ Borrow Checker | BorrowChecker
 binding | ???
 Vector | ???
 Bound Check | ???
+Collection | ???
 
 bitte ergänzen und danach immer hier nachschauen
+Begriffe die mir unklar waren habe ich erst mal englisch gelassen, sollten wir später noch mal greppen
