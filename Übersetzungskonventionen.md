@@ -7,3 +7,7 @@ Ownership | Besitztum
 Borrow Checker | BorrowChecker
 (im)mutable | ???
 binding | ???
+Vector | ???
+
+
+bitte ergänzen und danach immer hier nachschauen
