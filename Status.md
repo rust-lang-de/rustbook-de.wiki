@@ -15,9 +15,9 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 - [x] Effektives Rust ~ [hoodie]
     - [x] Der Stack und der Heap ~ [hoodie]
     - [x] Testen ~ [hoodie]
-    - [ ] Bedingte Kompilierung ~ [hoodie]
-    - [ ] Dokumentation ~ [hoodie]
-    - [ ] Iteratoren
+    - [x] Bedingte Kompilierung ~ [hoodie]
+    - [x] Dokumentation ~ [hoodie]
+    - [ ] Iteratoren ~ [hoodie]
     - [ ] Nebenläufigkeit
     - [ ] Fehlerbehandlung
     - [ ] Garantien Wählen
