@@ -17,8 +17,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Testen ~ [hoodie]
     - [x] Bedingte Kompilierung ~ [hoodie]
     - [x] Dokumentation ~ [hoodie]
-    - [ ] Iteratoren ~ [hoodie]
-    - [ ] Nebenläufigkeit
+    - [x] Iteratoren ~ [hoodie]
+    - [ ] Nebenläufigkeit ~ [hoodie]
     - [ ] Fehlerbehandlung
     - [ ] Garantien Wählen
     - [ ] FFI
