@@ -1,15 +1,15 @@
-eng. Begriff  | Übersetzung
-------------- | -------------
-Iterators | Iteratoren
-Range | ???
-Borrowing | Ausleihen
-Ownership | Besitztum
+eng. Begriff   | Übersetzung
+-------------- | -------------
+Iterators      | Iteratoren
+Range          | Range
+Borrowing      | Ausleihen
+Ownership      | Besitztum
 Borrow Checker | BorrowChecker
-(im)mutable | ???
-binding | ???
-Vector | ???
-Bound Check | ???
-Collection | ???
+(im)mutable    | ???
+binding        | ???
+Vector         | ???
+Bound Check    | ???
+Collection     | ???
 
 bitte ergänzen und danach immer hier nachschauen
 Begriffe die mir unklar waren habe ich erst mal englisch gelassen, sollten wir später noch mal greppen
