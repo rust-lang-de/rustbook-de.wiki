@@ -29,11 +29,11 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Funktionen ~ [panicbit]
     - [x] Primitive Typen ~ [panicbit]
     - [x] Kommentare ~ [panicbit]
-    - [ ] if ~ [panicbit]
+    - [x] if ~ [panicbit]
     - [x] Schleifen ~ [panicbit]
-    - [ ] Besitz
-    - [ ] Referenzen und Ausleihen
-    - [ ] Lebzeiten
+    - [ ] Besitz ~ [panicbit]
+    - [ ] Referenzen und Ausleihen ~ [panicbit]
+    - [ ] Lebzeiten ~ [panicbit]
     - [ ] Veränderbarkeit
     - [ ] Structs
     - [ ] Enums
