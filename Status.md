@@ -30,7 +30,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Primitive Typen ~ [panicbit]
     - [x] Kommentare ~ [panicbit]
     - [ ] if ~ [panicbit]
-    - [ ] Schleifen ~ [panicbit]
+    - [x] Schleifen ~ [panicbit]
     - [ ] Besitz
     - [ ] Referenzen und Ausleihen
     - [ ] Lebzeiten
