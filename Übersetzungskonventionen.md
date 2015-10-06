@@ -3,13 +3,13 @@ eng. Begriff   | Übersetzung
 Iterators      | Iteratoren
 Range          | Range
 Borrowing      | Ausleihen
-Ownership      | Besitztum
+Ownership      | Besitz
 Borrow Checker | BorrowChecker
-(im)mutable    | ???
-binding        | ???
-Vector         | ???
-Bound Check    | ???
-Collection     | ???
+(im)mutable    | (un-)veränderbar
+binding        | Bindung
+Vector         | Vektor
+Bound Check    | Prüfung der Grenzen
+Collection     | Collection
 Pattern        | Muster
 PatternMatching| Musterabgleich
 
