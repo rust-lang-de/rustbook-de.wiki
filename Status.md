@@ -31,9 +31,9 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Kommentare ~ [panicbit]
     - [x] if ~ [panicbit]
     - [x] Schleifen ~ [panicbit]
-    - [ ] Besitz ~ [panicbit]
-    - [ ] Referenzen und Ausleihen ~ [panicbit]
-    - [ ] Lebzeiten ~ [panicbit]
+    - [x] Besitz ~ [panicbit]
+    - [x] Referenzen und Ausleihen ~ [panicbit]
+    - [ ] Lebensdauer ~ [panicbit]
     - [ ] Veränderbarkeit
     - [ ] Structs
     - [ ] Enums
