@@ -18,7 +18,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Bedingte Kompilierung ~ [hoodie]
     - [x] Dokumentation ~ [hoodie]
     - [x] Iteratoren ~ [hoodie]
-    - [ ] Nebenläufigkeit ~ [hoodie]
+    - [x] Nebenläufigkeit ~ [hoodie]
     - [ ] Fehlerbehandlung
     - [ ] Garantien Wählen
     - [ ] FFI
@@ -43,7 +43,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [ ] Vektoren
     - [ ] Strings
     - [ ] Generics
-    - [ ] Traits
+    - [ ] Traits ~ [hoodie]
     - [ ] Drop
     - [ ] if let
     - [ ] Trait Objekte
