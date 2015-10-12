@@ -1,3 +1,7 @@
+Der Leser sollte, wenn möglich, geduzt werden.
+Des Weiteren gelten die nachfolgenden Übersetzungen als ungefähre Richtlinien.
+
+
 eng. Begriff   | Übersetzung
 -------------- | -------------
 Iterators      | Iteratoren
@@ -14,6 +18,3 @@ Pattern        | Muster
 PatternMatching| Musterabgleich
 Lifetime       | Lebensdauer
 Compile-time   | Kompilierzeit
-
-bitte ergänzen und danach immer hier nachschauen
-Begriffe die mir unklar waren habe ich erst mal englisch gelassen, sollten wir später noch mal greppen
