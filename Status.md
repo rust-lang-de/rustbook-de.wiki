@@ -10,7 +10,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Hallo Cargo ~ [panicbit]
 - [x] Lerne Rust ~ [panicbit]
     - [x] Ratespiel ~ [panicbit]
-    - [ ] Speisende Philosophen
+    - [ ] Speisende Philosophen ~ [manchotix]
     - [ ] Rust in anderen Sprachen
 - [x] Effektives Rust ~ [hoodie]
     - [x] Der Stack und der Heap ~ [hoodie]
@@ -77,3 +77,4 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 
 [panicbit]: https://github.com/panicbit/rustbook-de
 [hoodie]: https://github.com/hoodie/rustbook-de
+[manchotix]: https://github.com/Manchotix/rustbook-de
