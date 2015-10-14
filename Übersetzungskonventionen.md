@@ -18,3 +18,4 @@ Pattern        | Muster
 PatternMatching| Musterabgleich
 Lifetime       | Lebensdauer
 Compile-time   | Kompilierzeit
+Scope          | ???
