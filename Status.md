@@ -35,7 +35,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Referenzen und Ausleihen ~ [panicbit]
     - [ ] Lebensdauer ~ [panicbit]
     - [ ] Veränderbarkeit
-    - [x] Structs ~ [AmusedShadow]
+    - [x] Structs ~ [amusedshadow]
     - [ ] Enums
     - [ ] Match
     - [ ] Muster
@@ -78,3 +78,4 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 [panicbit]: https://github.com/panicbit/rustbook-de
 [hoodie]: https://github.com/hoodie/rustbook-de
 [manchotix]: https://github.com/Manchotix/rustbook-de
+[amusedshadow]:https://github.com/AmusedShadow/rustbook-de
