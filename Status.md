@@ -35,7 +35,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Referenzen und Ausleihen ~ [panicbit]
     - [ ] Lebensdauer ~ [panicbit]
     - [ ] Veränderbarkeit
-    - [ ] Structs
+    - [x] Structs ~ [AmusedShadow]
     - [ ] Enums
     - [ ] Match
     - [ ] Muster
