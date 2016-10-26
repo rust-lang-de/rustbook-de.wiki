@@ -34,7 +34,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
     - [x] Besitz ~ [panicbit]
     - [x] Referenzen und Ausleihen ~ [panicbit]
     - [ ] Lebensdauer ~ [panicbit]
-    - [ ] Veränderbarkeit
+    - [ ] Veränderbarkeit ~ [payload]
     - [x] Structs ~ [amusedshadow]
     - [ ] Enums
     - [ ] Match
