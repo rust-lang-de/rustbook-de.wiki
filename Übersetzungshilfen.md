@@ -13,6 +13,6 @@
 * https://languagetool.org
 * https://www.grammarly.com (bisher nur englisch)
 
-# Automatisch Umwandlung von Tonaufnahmen in Textform (Untertitel)
+# Umwandlung von Tonaufnahmen in Textform (Untertitel)
 
 * https://youtube.com 
