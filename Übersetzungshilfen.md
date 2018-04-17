@@ -8,6 +8,10 @@
 * https://linguee.de (Inklusive Querverweise)
 * http://free-website-translation.com/ (Ganze Webseiten)
 
+## Übersetzungsplattform
+
+* https://weblate.org/en/
+
 
 # Grammatik, Rechtschreibung, ...
 
