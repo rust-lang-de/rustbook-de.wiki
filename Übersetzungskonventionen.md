@@ -4,6 +4,7 @@ Des Weiteren gelten die nachfolgenden Übersetzungen als ungefähre Richtlinien.
 
 eng. Begriff   | Übersetzung
 -------------- | -------------
+you            | du
 Iterators      | Iteratoren
 Range          | Range
 Borrowing      | Ausleihen
