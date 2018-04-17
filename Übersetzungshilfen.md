@@ -1,9 +1,10 @@
 # Übersetzung
 
+* https://gitlocalize.com/ (Github Integration)
 * https://dict.cc
-* http://www.reverso.net
-* https://www.deepl.com/translator
-* https://www.leo.org/englisch-deutsch
+* http://reverso.net
+* https://deepl.com/translator
+* https://leo.org/englisch-deutsch
 * https://linguee.de (Inklusive Querverweise)
 * http://free-website-translation.com/ (Ganze Webseiten)
 
