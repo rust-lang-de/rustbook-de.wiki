@@ -8,11 +8,11 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [title-page.md](https://github.com/rust-lang/book/blob/master/src/title-page.md) | [title-page.md](../blob/master/src/title-page.md) |  | [damoasda] |
 | [foreword.md](https://github.com/rust-lang/book/blob/master/src/foreword.md) | [foreword.md](../blob/master/src/foreword.md) |  | [damoasda] |
 | [ch00-00-introduction.md](https://github.com/rust-lang/book/blob/master/src/ch00-00-introduction.md) | [ch00-00-introduction.md](../blob/master/src/ch00-00-introduction.md) |  | [damoasda] |
-| [ch01-00-getting-started.md](https://github.com/rust-lang/book/blob/master/src/ch01-00-getting-started.md) | [ch01-00-getting-started.md](../blob/master/src/ch01-00-getting-started.md) |  |  |
-| [ch01-01-installation.md](https://github.com/rust-lang/book/blob/master/src/ch01-01-installation.md) | [ch01-01-installation.md](../blob/master/src/ch01-01-installation.md) |  |  |
-| [ch01-02-hello-world.md](https://github.com/rust-lang/book/blob/master/src/ch01-02-hello-world.md) | [ch01-02-hello-world.md](../blob/master/src/ch01-02-hello-world.md) |  |  |
-| [ch01-03-hello-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch01-03-hello-cargo.md) | [ch01-03-hello-cargo.md](../blob/master/src/ch01-03-hello-cargo.md) |  |  |
-| [ch02-00-guessing-game-tutorial.md](https://github.com/rust-lang/book/blob/master/src/ch02-00-guessing-game-tutorial.md) | [ch02-00-guessing-game-tutorial.md](../blob/master/src/ch02-00-guessing-game-tutorial.md) |  |  |
+| [ch01-00-getting-started.md](https://github.com/rust-lang/book/blob/master/src/ch01-00-getting-started.md) | [ch01-00-getting-started.md](../blob/master/src/ch01-00-getting-started.md) |  | [pemistahl] |
+| [ch01-01-installation.md](https://github.com/rust-lang/book/blob/master/src/ch01-01-installation.md) | [ch01-01-installation.md](../blob/master/src/ch01-01-installation.md) |  | [pemistahl] |
+| [ch01-02-hello-world.md](https://github.com/rust-lang/book/blob/master/src/ch01-02-hello-world.md) | [ch01-02-hello-world.md](../blob/master/src/ch01-02-hello-world.md) |  | [pemistahl] |
+| [ch01-03-hello-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch01-03-hello-cargo.md) | [ch01-03-hello-cargo.md](../blob/master/src/ch01-03-hello-cargo.md) |  | [pemistahl] |
+| [ch02-00-guessing-game-tutorial.md](https://github.com/rust-lang/book/blob/master/src/ch02-00-guessing-game-tutorial.md) | [ch02-00-guessing-game-tutorial.md](../blob/master/src/ch02-00-guessing-game-tutorial.md) |  | [pemistahl] |
 | [ch03-00-common-programming-concepts.md](https://github.com/rust-lang/book/blob/master/src/ch03-00-common-programming-concepts.md) | [ch03-00-common-programming-concepts.md](../blob/master/src/ch03-00-common-programming-concepts.md) |  |  |
 | [ch03-01-variables-and-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch03-01-variables-and-mutability.md) | [ch03-01-variables-and-mutability.md](../blob/master/src/ch03-01-variables-and-mutability.md) |  |  |
 | [ch03-02-data-types.md](https://github.com/rust-lang/book/blob/master/src/ch03-02-data-types.md) | [ch03-02-data-types.md](../blob/master/src/ch03-02-data-types.md) |  |  |
@@ -111,3 +111,4 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [appendix-07-nightly-rust.md](https://github.com/rust-lang/book/blob/master/src/appendix-07-nightly-rust.md) | [appendix-07-nightly-rust.md](../blob/master/src/appendix-07-nightly-rust.md) |  |  |
 
 [damoasda]: https://github.com/damoasda/rustbook-de
+[pemistahl]: https://github.com/pemistahl/rustbook-de
