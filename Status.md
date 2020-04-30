@@ -4,7 +4,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 
 | Englische Originaldatei auf rust-lang/book | Übersetzung | Letzte Aktualisierung | Aktueller Übersetzer |
 |--------------------------------------------|-------------|-----------------------|----------------------|
-| [SUMMARY.md](https://github.com/rust-lang/book/blob/master/src/SUMMARY.md) | [SUMMARY.md](../blob/master/src/SUMMARY.md) |  | [damoasda] |
+| [SUMMARY.md](https://github.com/rust-lang/book/blob/master/src/SUMMARY.md) | [SUMMARY.md](../blob/master/src/SUMMARY.md) | 30.04.2020 | |
 | [title-page.md](https://github.com/rust-lang/book/blob/master/src/title-page.md) | [title-page.md](../blob/master/src/title-page.md) |  | [damoasda] |
 | [foreword.md](https://github.com/rust-lang/book/blob/master/src/foreword.md) | [foreword.md](../blob/master/src/foreword.md) |  | [damoasda] |
 | [ch00-00-introduction.md](https://github.com/rust-lang/book/blob/master/src/ch00-00-introduction.md) | [ch00-00-introduction.md](../blob/master/src/ch00-00-introduction.md) |  | [damoasda] |
