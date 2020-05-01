@@ -4,19 +4,29 @@ Des Weiteren gelten die nachfolgenden Übersetzungen als ungefähre Richtlinien.
 
 Englisch         | Deutsch
 ---------------- | -------------
-Binding          | Bindung
-Borrow Checker   | Ausleihenprüfer
-Borrowing        | Ausleihen
-Bound Check      | Beschränkungsprüfung
-Collection       | Kollektion
-Compile-time     | Kompilierzeit
-(im)mutable      | (un-)veränderbar
-Iterators        | Iteratoren
-Lifetime         | Lebensdauer
-Ownership        | Besitz
-Pattern          | Muster
-Pattern Matching | Musterabgleich
-Range            | Reihe
-Scope            | Geltungsbereich
-Vector           | Vektor
+binding          | Bindung
+borrow checker   | Ausleihenprüfer
+borrowing        | Ausleihen
+bound check      | Beschränkungsprüfung
+build            | bauen, Bauvorgang
+closure          | Funktionsabschluss
+collection       | Kollektion
+compile-time     | Kompilierzeit
+crate            | Kiste
+hash map         | Hashtabelle
+heap             | dynamischer Speicher
+(im)mutable      | (un-)veränderlich
+iterators        | Iteratoren
+lifetime         | Lebensdauer
+multi-threaded   | mehrsträngig
+ownership        | Eigentümerschaft
+pattern          | Muster
+pattern matching | Musterabgleich
+range            | Reihe
+scope            | Gültigkeitsbereich
+single-threaded  | einsträngig
+structs          | Strukturen
+trait            | Merkmal
+unsafe           | unsicher
+vector           | Vektor
 you              | du / man
