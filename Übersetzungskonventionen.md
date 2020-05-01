@@ -11,6 +11,7 @@ bound check      | Beschränkungsprüfung
 build            | bauen, Bauvorgang
 closure          | Funktionsabschluss
 collection       | Kollektion
+compile          | kompilieren
 compile-time     | Kompilierzeit
 crate            | Kiste
 hash map         | Hashtabelle
