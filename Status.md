@@ -6,7 +6,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 |--------------------------------------------|-------------|-----------------------|----------------------|
 | [SUMMARY.md](https://github.com/rust-lang/book/blob/master/src/SUMMARY.md) | [SUMMARY.md](../blob/master/src/SUMMARY.md) | 30.04.2020 | |
 | [title-page.md](https://github.com/rust-lang/book/blob/master/src/title-page.md) | [title-page.md](../blob/master/src/title-page.md) | 01.05.2020 | |
-| [foreword.md](https://github.com/rust-lang/book/blob/master/src/foreword.md) | [foreword.md](../blob/master/src/foreword.md) |  | [damoasda] |
+| [foreword.md](https://github.com/rust-lang/book/blob/master/src/foreword.md) | [foreword.md](../blob/master/src/foreword.md) | 01.05.2020 | |
 | [ch00-00-introduction.md](https://github.com/rust-lang/book/blob/master/src/ch00-00-introduction.md) | [ch00-00-introduction.md](../blob/master/src/ch00-00-introduction.md) |  | [damoasda] |
 | [ch01-00-getting-started.md](https://github.com/rust-lang/book/blob/master/src/ch01-00-getting-started.md) | [ch01-00-getting-started.md](../blob/master/src/ch01-00-getting-started.md) |  | [pemistahl] |
 | [ch01-01-installation.md](https://github.com/rust-lang/book/blob/master/src/ch01-01-installation.md) | [ch01-01-installation.md](../blob/master/src/ch01-01-installation.md) |  | [pemistahl] |
