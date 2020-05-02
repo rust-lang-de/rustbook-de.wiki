@@ -20,6 +20,7 @@ heap             | dynamischer Speicher
 (im)mutable      | (un-)veränderlich
 iterators        | Iteratoren
 lifetime         | Lebensdauer
+listing          | Codeblock
 multi-threaded   | mehrsträngig
 ownership        | Eigentümerschaft
 pattern          | Muster
