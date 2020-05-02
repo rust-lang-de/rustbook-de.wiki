@@ -14,6 +14,7 @@ collection       | Kollektion
 compile          | kompilieren
 compile-time     | Kompilierzeit
 crate            | Kiste
+enum             | Aufzählung
 hash map         | Hashtabelle
 heap             | dynamischer Speicher
 (im)mutable      | (un-)veränderlich
