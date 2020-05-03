@@ -23,8 +23,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch04-01-what-is-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-01-what-is-ownership.md) | [ch04-01-what-is-ownership.md](../blob/master/src/ch04-01-what-is-ownership.md) |  |  |
 | [ch04-02-references-and-borrowing.md](https://github.com/rust-lang/book/blob/master/src/ch04-02-references-and-borrowing.md) | [ch04-02-references-and-borrowing.md](../blob/master/src/ch04-02-references-and-borrowing.md) |  |  |
 | [ch04-03-slices.md](https://github.com/rust-lang/book/blob/master/src/ch04-03-slices.md) | [ch04-03-slices.md](../blob/master/src/ch04-03-slices.md) |  |  |
-| [ch05-00-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-00-structs.md) | [ch05-00-structs.md](../blob/master/src/ch05-00-structs.md) |  | [damoasda] |
-| [ch05-01-defining-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-01-defining-structs.md) | [ch05-01-defining-structs.md](../blob/master/src/ch05-01-defining-structs.md) |  | [damoasda] |
+| [ch05-00-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-00-structs.md) | [ch05-00-structs.md](../blob/master/src/ch05-00-structs.md) | 03.05.2020 |  |
+| [ch05-01-defining-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-01-defining-structs.md) | [ch05-01-defining-structs.md](../blob/master/src/ch05-01-defining-structs.md) | 03.05.2020 |  |
 | [ch05-02-example-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-02-example-structs.md) | [ch05-02-example-structs.md](../blob/master/src/ch05-02-example-structs.md) |  | [damoasda] |
 | [ch05-03-method-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch05-03-method-syntax.md) | [ch05-03-method-syntax.md](../blob/master/src/ch05-03-method-syntax.md) |  | [damoasda] |
 | [ch06-00-enums.md](https://github.com/rust-lang/book/blob/master/src/ch06-00-enums.md) | [ch06-00-enums.md](../blob/master/src/ch06-00-enums.md) |  |  |
