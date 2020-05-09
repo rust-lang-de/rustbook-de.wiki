@@ -26,11 +26,11 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch05-00-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-00-structs.md) | [ch05-00-structs.md](../blob/master/src/ch05-00-structs.md) | 03.05.2020 |  |
 | [ch05-01-defining-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-01-defining-structs.md) | [ch05-01-defining-structs.md](../blob/master/src/ch05-01-defining-structs.md) | 03.05.2020 |  |
 | [ch05-02-example-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-02-example-structs.md) | [ch05-02-example-structs.md](../blob/master/src/ch05-02-example-structs.md) | 03.05.2020 |  |
-| [ch05-03-method-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch05-03-method-syntax.md) | [ch05-03-method-syntax.md](../blob/master/src/ch05-03-method-syntax.md) |  | [damoasda] |
-| [ch06-00-enums.md](https://github.com/rust-lang/book/blob/master/src/ch06-00-enums.md) | [ch06-00-enums.md](../blob/master/src/ch06-00-enums.md) |  |  |
-| [ch06-01-defining-an-enum.md](https://github.com/rust-lang/book/blob/master/src/ch06-01-defining-an-enum.md) | [ch06-01-defining-an-enum.md](../blob/master/src/ch06-01-defining-an-enum.md) |  |  |
-| [ch06-02-match.md](https://github.com/rust-lang/book/blob/master/src/ch06-02-match.md) | [ch06-02-match.md](../blob/master/src/ch06-02-match.md) |  |  |
-| [ch06-03-if-let.md](https://github.com/rust-lang/book/blob/master/src/ch06-03-if-let.md) | [ch06-03-if-let.md](../blob/master/src/ch06-03-if-let.md) |  |  |
+| [ch05-03-method-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch05-03-method-syntax.md) | [ch05-03-method-syntax.md](../blob/master/src/ch05-03-method-syntax.md) | 09.05.2020 |  |
+| [ch06-00-enums.md](https://github.com/rust-lang/book/blob/master/src/ch06-00-enums.md) | [ch06-00-enums.md](../blob/master/src/ch06-00-enums.md) |  | [damoasda] |
+| [ch06-01-defining-an-enum.md](https://github.com/rust-lang/book/blob/master/src/ch06-01-defining-an-enum.md) | [ch06-01-defining-an-enum.md](../blob/master/src/ch06-01-defining-an-enum.md) |  | [damoasda] |
+| [ch06-02-match.md](https://github.com/rust-lang/book/blob/master/src/ch06-02-match.md) | [ch06-02-match.md](../blob/master/src/ch06-02-match.md) |  | [damoasda] |
+| [ch06-03-if-let.md](https://github.com/rust-lang/book/blob/master/src/ch06-03-if-let.md) | [ch06-03-if-let.md](../blob/master/src/ch06-03-if-let.md) |  | [damoasda] |
 | [ch07-00-managing-growing-projects-with-packages-crates-and-modules.md](https://github.com/rust-lang/book/blob/master/src/ch07-00-managing-growing-projects-with-packages-crates-and-modules.md) | [ch07-00-managing-growing-projects-with-packages-crates-and-modules.md](../blob/master/src/ch07-00-managing-growing-projects-with-packages-crates-and-modules.md) |  |  |
 | [ch07-01-packages-and-crates.md](https://github.com/rust-lang/book/blob/master/src/ch07-01-packages-and-crates.md) | [ch07-01-packages-and-crates.md](../blob/master/src/ch07-01-packages-and-crates.md) |  |  |
 | [ch07-02-defining-modules-to-control-scope-and-privacy.md](https://github.com/rust-lang/book/blob/master/src/ch07-02-defining-modules-to-control-scope-and-privacy.md) | [ch07-02-defining-modules-to-control-scope-and-privacy.md](../blob/master/src/ch07-02-defining-modules-to-control-scope-and-privacy.md) |  |  |
