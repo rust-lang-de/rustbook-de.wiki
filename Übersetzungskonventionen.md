@@ -15,6 +15,7 @@ compile          | kompilieren
 compile-time     | Kompilierzeit
 crate            | Kiste
 enum             | Aufzählung
+garbage collector | automatische Speicherbereinigung
 hash map         | Hashtabelle
 heap             | dynamischer Speicher
 (im)mutable      | (un-)veränderlich
