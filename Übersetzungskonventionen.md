@@ -28,6 +28,7 @@ pattern matching | Musterabgleich
 range            | Reihe
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
+stack            | Stapelspeicher
 structs          | Strukturen
 trait            | Merkmal
 unsafe           | unsicher
