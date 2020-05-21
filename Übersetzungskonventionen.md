@@ -30,6 +30,7 @@ range            | Reihe
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
 stack            | Stapelspeicher
+string           | Zeichenkette
 structs          | Strukturen
 trait            | Merkmal
 unsafe           | unsicher
