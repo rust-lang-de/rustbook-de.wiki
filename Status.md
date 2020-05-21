@@ -21,7 +21,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch03-05-control-flow.md](https://github.com/rust-lang/book/blob/master/src/ch03-05-control-flow.md) | [ch03-05-control-flow.md](../blob/master/src/ch03-05-control-flow.md) |  |  |
 | [ch04-00-understanding-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-00-understanding-ownership.md) | [ch04-00-understanding-ownership.md](../blob/master/src/ch04-00-understanding-ownership.md) | 17.05.2020 |  |
 | [ch04-01-what-is-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-01-what-is-ownership.md) | [ch04-01-what-is-ownership.md](../blob/master/src/ch04-01-what-is-ownership.md) | 17.05.2020 |  |
-| [ch04-02-references-and-borrowing.md](https://github.com/rust-lang/book/blob/master/src/ch04-02-references-and-borrowing.md) | [ch04-02-references-and-borrowing.md](../blob/master/src/ch04-02-references-and-borrowing.md) |  | [damoasda] |
+| [ch04-02-references-and-borrowing.md](https://github.com/rust-lang/book/blob/master/src/ch04-02-references-and-borrowing.md) | [ch04-02-references-and-borrowing.md](../blob/master/src/ch04-02-references-and-borrowing.md) | 21.05.2020 |  |
 | [ch04-03-slices.md](https://github.com/rust-lang/book/blob/master/src/ch04-03-slices.md) | [ch04-03-slices.md](../blob/master/src/ch04-03-slices.md) |  | [damoasda] |
 | [ch05-00-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-00-structs.md) | [ch05-00-structs.md](../blob/master/src/ch05-00-structs.md) | 03.05.2020 |  |
 | [ch05-01-defining-structs.md](https://github.com/rust-lang/book/blob/master/src/ch05-01-defining-structs.md) | [ch05-01-defining-structs.md](../blob/master/src/ch05-01-defining-structs.md) | 03.05.2020 |  |
