@@ -29,6 +29,7 @@ pattern matching | Musterabgleich
 range            | Reihe
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
+slice            | Anteilstyp
 stack            | Stapelspeicher
 string           | Zeichenkette
 structs          | Strukturen
