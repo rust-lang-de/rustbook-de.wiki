@@ -22,6 +22,7 @@ heap             | dynamischer Speicher
 iterators        | Iteratoren
 lifetime         | Lebensdauer
 listing          | Codeblock
+map              | assoziatives Datenfeld
 multi-threaded   | mehrsträngig
 ownership        | Eigentümerschaft
 pattern          | Muster
