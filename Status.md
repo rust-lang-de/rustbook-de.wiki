@@ -15,8 +15,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch02-00-guessing-game-tutorial.md](https://github.com/rust-lang/book/blob/master/src/ch02-00-guessing-game-tutorial.md) | [ch02-00-guessing-game-tutorial.md](../blob/master/src/ch02-00-guessing-game-tutorial.md) |  | [pemistahl] |
 | [ch03-00-common-programming-concepts.md](https://github.com/rust-lang/book/blob/master/src/ch03-00-common-programming-concepts.md) | [ch03-00-common-programming-concepts.md](../blob/master/src/ch03-00-common-programming-concepts.md) |  | [m-n-n] |
 | [ch03-01-variables-and-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch03-01-variables-and-mutability.md) | [ch03-01-variables-and-mutability.md](../blob/master/src/ch03-01-variables-and-mutability.md) |  | [m-n-n] |
-| [ch03-02-data-types.md](https://github.com/rust-lang/book/blob/master/src/ch03-02-data-types.md) | [ch03-02-data-types.md](../blob/master/src/ch03-02-data-types.md) |  |  |
-| [ch03-03-how-functions-work.md](https://github.com/rust-lang/book/blob/master/src/ch03-03-how-functions-work.md) | [ch03-03-how-functions-work.md](../blob/master/src/ch03-03-how-functions-work.md) |  |  |
+| [ch03-02-data-types.md](https://github.com/rust-lang/book/blob/master/src/ch03-02-data-types.md) | [ch03-02-data-types.md](../blob/master/src/ch03-02-data-types.md) |  | [a1lu] |
+| [ch03-03-how-functions-work.md](https://github.com/rust-lang/book/blob/master/src/ch03-03-how-functions-work.md) | [ch03-03-how-functions-work.md](../blob/master/src/ch03-03-how-functions-work.md) |  | [a1lu] |
 | [ch03-04-comments.md](https://github.com/rust-lang/book/blob/master/src/ch03-04-comments.md) | [ch03-04-comments.md](../blob/master/src/ch03-04-comments.md) |  |  |
 | [ch03-05-control-flow.md](https://github.com/rust-lang/book/blob/master/src/ch03-05-control-flow.md) | [ch03-05-control-flow.md](../blob/master/src/ch03-05-control-flow.md) |  |  |
 | [ch04-00-understanding-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-00-understanding-ownership.md) | [ch04-00-understanding-ownership.md](../blob/master/src/ch04-00-understanding-ownership.md) | 17.05.2020 |  |
@@ -113,3 +113,4 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 [damoasda]: https://github.com/damoasda/rustbook-de
 [pemistahl]: https://github.com/pemistahl/rustbook-de
 [m-n-n]: https://github.com/m-n-n/rustbook-de
+[a1lu]: https://github.com/a1lu/rustbook-de
