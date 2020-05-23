@@ -13,6 +13,7 @@ closure          | Funktionsabschluss
 collection       | Kollektion
 compile          | kompilieren
 compile-time     | Kompilierzeit
+compiler         | Kompilierer
 crate            | Kiste
 enum             | Aufzählung
 garbage collector | automatische Speicherbereinigung
