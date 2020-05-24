@@ -39,7 +39,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch07-05-separating-modules-into-different-files.md](https://github.com/rust-lang/book/blob/master/src/ch07-05-separating-modules-into-different-files.md) | [ch07-05-separating-modules-into-different-files.md](../blob/master/src/ch07-05-separating-modules-into-different-files.md) |  |  |
 | [ch08-00-common-collections.md](https://github.com/rust-lang/book/blob/master/src/ch08-00-common-collections.md) | [ch08-00-common-collections.md](../blob/master/src/ch08-00-common-collections.md) | 23.05.2020 |  |
 | [ch08-01-vectors.md](https://github.com/rust-lang/book/blob/master/src/ch08-01-vectors.md) | [ch08-01-vectors.md](../blob/master/src/ch08-01-vectors.md) | 23.05.2020 |  |
-| [ch08-02-strings.md](https://github.com/rust-lang/book/blob/master/src/ch08-02-strings.md) | [ch08-02-strings.md](../blob/master/src/ch08-02-strings.md) |  | [damoasda] |
+| [ch08-02-strings.md](https://github.com/rust-lang/book/blob/master/src/ch08-02-strings.md) | [ch08-02-strings.md](../blob/master/src/ch08-02-strings.md) | 24.05.2020 |  |
 | [ch08-03-hash-maps.md](https://github.com/rust-lang/book/blob/master/src/ch08-03-hash-maps.md) | [ch08-03-hash-maps.md](../blob/master/src/ch08-03-hash-maps.md) |  | [damoasda] |
 | [ch09-00-error-handling.md](https://github.com/rust-lang/book/blob/master/src/ch09-00-error-handling.md) | [ch09-00-error-handling.md](../blob/master/src/ch09-00-error-handling.md) |  |  |
 | [ch09-01-unrecoverable-errors-with-panic.md](https://github.com/rust-lang/book/blob/master/src/ch09-01-unrecoverable-errors-with-panic.md) | [ch09-01-unrecoverable-errors-with-panic.md](../blob/master/src/ch09-01-unrecoverable-errors-with-panic.md) |  |  |
