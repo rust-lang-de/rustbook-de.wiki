@@ -17,6 +17,7 @@ compiler         | Kompilierer
 crate            | Kiste
 enum             | Aufzählung
 garbage collector | automatische Speicherbereinigung
+generics         | generische Datentypen
 hash map         | Hashtabelle
 heap             | dynamischer Speicher
 (im)mutable      | (un-)veränderlich
