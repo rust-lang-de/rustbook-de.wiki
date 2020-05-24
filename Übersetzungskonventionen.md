@@ -15,6 +15,7 @@ compile          | kompilieren
 compile-time     | Kompilierzeit
 compiler         | Kompilierer
 crate            | Kiste
+deref coercion   | automatische Umwandlung
 enum             | Aufzählung
 garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
