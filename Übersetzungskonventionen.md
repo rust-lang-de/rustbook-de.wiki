@@ -28,6 +28,7 @@ listing          | Codeblock
 map              | assoziatives Datenfeld
 multi-threaded   | mehrsträngig
 ownership        | Eigentümerschaft
+owned            | aneigenbar (Typ)
 pattern          | Muster
 pattern matching | Musterabgleich
 range            | Reihe
