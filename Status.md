@@ -45,8 +45,8 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch09-01-unrecoverable-errors-with-panic.md](https://github.com/rust-lang/book/blob/master/src/ch09-01-unrecoverable-errors-with-panic.md) | [ch09-01-unrecoverable-errors-with-panic.md](../blob/master/src/ch09-01-unrecoverable-errors-with-panic.md) | 27.05.2020 |  |
 | [ch09-02-recoverable-errors-with-result.md](https://github.com/rust-lang/book/blob/master/src/ch09-02-recoverable-errors-with-result.md) | [ch09-02-recoverable-errors-with-result.md](../blob/master/src/ch09-02-recoverable-errors-with-result.md) | 30.05.2020 |  |
 | [ch09-03-to-panic-or-not-to-panic.md](https://github.com/rust-lang/book/blob/master/src/ch09-03-to-panic-or-not-to-panic.md) | [ch09-03-to-panic-or-not-to-panic.md](../blob/master/src/ch09-03-to-panic-or-not-to-panic.md) | 30.05.2020 |  |
-| [ch10-00-generics.md](https://github.com/rust-lang/book/blob/master/src/ch10-00-generics.md) | [ch10-00-generics.md](../blob/master/src/ch10-00-generics.md) |  | [damoasda] |
-| [ch10-01-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-01-syntax.md) | [ch10-01-syntax.md](../blob/master/src/ch10-01-syntax.md) |  | [damoasda] |
+| [ch10-00-generics.md](https://github.com/rust-lang/book/blob/master/src/ch10-00-generics.md) | [ch10-00-generics.md](../blob/master/src/ch10-00-generics.md) | 31.05.2020 |  |
+| [ch10-01-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-01-syntax.md) | [ch10-01-syntax.md](../blob/master/src/ch10-01-syntax.md) | 31.05.2020 |  |
 | [ch10-02-traits.md](https://github.com/rust-lang/book/blob/master/src/ch10-02-traits.md) | [ch10-02-traits.md](../blob/master/src/ch10-02-traits.md) |  | [damoasda] |
 | [ch10-03-lifetime-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-03-lifetime-syntax.md) | [ch10-03-lifetime-syntax.md](../blob/master/src/ch10-03-lifetime-syntax.md) |  | [damoasda] |
 | [ch11-00-testing.md](https://github.com/rust-lang/book/blob/master/src/ch11-00-testing.md) | [ch11-00-testing.md](../blob/master/src/ch11-00-testing.md) |  |  |
