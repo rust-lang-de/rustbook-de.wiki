@@ -40,6 +40,7 @@ stack            | Stapelspeicher
 string           | Zeichenkette
 structs          | Strukturen
 trait            | Merkmal
+trait bound      | Merkmalsabgrenzung
 unsafe           | unsicher
 vector           | Vektor
 you              | du / man
