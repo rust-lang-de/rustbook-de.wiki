@@ -47,7 +47,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch09-03-to-panic-or-not-to-panic.md](https://github.com/rust-lang/book/blob/master/src/ch09-03-to-panic-or-not-to-panic.md) | [ch09-03-to-panic-or-not-to-panic.md](../blob/master/src/ch09-03-to-panic-or-not-to-panic.md) | 30.05.2020 |  |
 | [ch10-00-generics.md](https://github.com/rust-lang/book/blob/master/src/ch10-00-generics.md) | [ch10-00-generics.md](../blob/master/src/ch10-00-generics.md) | 31.05.2020 |  |
 | [ch10-01-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-01-syntax.md) | [ch10-01-syntax.md](../blob/master/src/ch10-01-syntax.md) | 31.05.2020 |  |
-| [ch10-02-traits.md](https://github.com/rust-lang/book/blob/master/src/ch10-02-traits.md) | [ch10-02-traits.md](../blob/master/src/ch10-02-traits.md) |  | [damoasda] |
+| [ch10-02-traits.md](https://github.com/rust-lang/book/blob/master/src/ch10-02-traits.md) | [ch10-02-traits.md](../blob/master/src/ch10-02-traits.md) | 01.06.2020 |  |
 | [ch10-03-lifetime-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-03-lifetime-syntax.md) | [ch10-03-lifetime-syntax.md](../blob/master/src/ch10-03-lifetime-syntax.md) |  | [damoasda] |
 | [ch11-00-testing.md](https://github.com/rust-lang/book/blob/master/src/ch11-00-testing.md) | [ch11-00-testing.md](../blob/master/src/ch11-00-testing.md) |  |  |
 | [ch11-01-writing-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-01-writing-tests.md) | [ch11-01-writing-tests.md](../blob/master/src/ch11-01-writing-tests.md) |  |  |
