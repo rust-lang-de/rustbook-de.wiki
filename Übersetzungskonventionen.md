@@ -30,6 +30,7 @@ map              | assoziatives Datenfeld
 multi-threaded   | mehrsträngig
 ownership        | Eigentümerschaft
 owned            | aneigenbar (Typ)
+panics           | bricht (das Programm) ab
 pattern          | Muster
 pattern matching | Musterabgleich
 range            | Reihe
