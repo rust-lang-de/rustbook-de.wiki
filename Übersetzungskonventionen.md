@@ -40,6 +40,7 @@ slice            | Anteilstyp
 stack            | Stapelspeicher
 string           | Zeichenkette
 structs          | Strukturen
+thread           | Strang
 trait            | Merkmal
 trait bound      | Merkmalsabgrenzung
 unsafe           | unsicher
