@@ -52,7 +52,7 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch11-00-testing.md](https://github.com/rust-lang/book/blob/master/src/ch11-00-testing.md) | [ch11-00-testing.md](../blob/master/src/ch11-00-testing.md) | 03.06.2020 |  |
 | [ch11-01-writing-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-01-writing-tests.md) | [ch11-01-writing-tests.md](../blob/master/src/ch11-01-writing-tests.md) | 03.06.2020 |  |
 | [ch11-02-running-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-02-running-tests.md) | [ch11-02-running-tests.md](../blob/master/src/ch11-02-running-tests.md) | 03.06.2020 |  |
-| [ch11-03-test-organization.md](https://github.com/rust-lang/book/blob/master/src/ch11-03-test-organization.md) | [ch11-03-test-organization.md](../blob/master/src/ch11-03-test-organization.md) |  | [damoasda] |
+| [ch11-03-test-organization.md](https://github.com/rust-lang/book/blob/master/src/ch11-03-test-organization.md) | [ch11-03-test-organization.md](../blob/master/src/ch11-03-test-organization.md) | 03.06.2020 |  |
 | [ch12-00-an-io-project.md](https://github.com/rust-lang/book/blob/master/src/ch12-00-an-io-project.md) | [ch12-00-an-io-project.md](../blob/master/src/ch12-00-an-io-project.md) |  |  |
 | [ch12-01-accepting-command-line-arguments.md](https://github.com/rust-lang/book/blob/master/src/ch12-01-accepting-command-line-arguments.md) | [ch12-01-accepting-command-line-arguments.md](../blob/master/src/ch12-01-accepting-command-line-arguments.md) |  |  |
 | [ch12-02-reading-a-file.md](https://github.com/rust-lang/book/blob/master/src/ch12-02-reading-a-file.md) | [ch12-02-reading-a-file.md](../blob/master/src/ch12-02-reading-a-file.md) |  |  |
