@@ -101,14 +101,14 @@ dann trage dich bitte mit einem Link zu deinem Repo ein.
 | [ch20-01-single-threaded.md](https://github.com/rust-lang/book/blob/master/src/ch20-01-single-threaded.md) | [ch20-01-single-threaded.md](../blob/master/src/ch20-01-single-threaded.md) |  |  |
 | [ch20-02-multithreaded.md](https://github.com/rust-lang/book/blob/master/src/ch20-02-multithreaded.md) | [ch20-02-multithreaded.md](../blob/master/src/ch20-02-multithreaded.md) |  |  |
 | [ch20-03-graceful-shutdown-and-cleanup.md](https://github.com/rust-lang/book/blob/master/src/ch20-03-graceful-shutdown-and-cleanup.md) | [ch20-03-graceful-shutdown-and-cleanup.md](../blob/master/src/ch20-03-graceful-shutdown-and-cleanup.md) |  |  |
-| [appendix-00.md](https://github.com/rust-lang/book/blob/master/src/appendix-00.md) | [appendix-00.md](../blob/master/src/appendix-00.md) |  |  |
-| [appendix-01-keywords.md](https://github.com/rust-lang/book/blob/master/src/appendix-01-keywords.md) | [appendix-01-keywords.md](../blob/master/src/appendix-01-keywords.md) |  |  |
-| [appendix-02-operators.md](https://github.com/rust-lang/book/blob/master/src/appendix-02-operators.md) | [appendix-02-operators.md](../blob/master/src/appendix-02-operators.md) |  |  |
-| [appendix-03-derivable-traits.md](https://github.com/rust-lang/book/blob/master/src/appendix-03-derivable-traits.md) | [appendix-03-derivable-traits.md](../blob/master/src/appendix-03-derivable-traits.md) |  |  |
-| [appendix-04-useful-development-tools.md](https://github.com/rust-lang/book/blob/master/src/appendix-04-useful-development-tools.md) | [appendix-04-useful-development-tools.md](../blob/master/src/appendix-04-useful-development-tools.md) |  |  |
-| [appendix-05-editions.md](https://github.com/rust-lang/book/blob/master/src/appendix-05-editions.md) | [appendix-05-editions.md](../blob/master/src/appendix-05-editions.md) |  |  |
-| [appendix-06-translation.md](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md) | [appendix-06-translation.md](../blob/master/src/appendix-06-translation.md) |  |  |
-| [appendix-07-nightly-rust.md](https://github.com/rust-lang/book/blob/master/src/appendix-07-nightly-rust.md) | [appendix-07-nightly-rust.md](../blob/master/src/appendix-07-nightly-rust.md) |  |  |
+| [appendix-00.md](https://github.com/rust-lang/book/blob/master/src/appendix-00.md) | [appendix-00.md](../blob/master/src/appendix-00.md) |  | [damoasda] |
+| [appendix-01-keywords.md](https://github.com/rust-lang/book/blob/master/src/appendix-01-keywords.md) | [appendix-01-keywords.md](../blob/master/src/appendix-01-keywords.md) |  | [damoasda] |
+| [appendix-02-operators.md](https://github.com/rust-lang/book/blob/master/src/appendix-02-operators.md) | [appendix-02-operators.md](../blob/master/src/appendix-02-operators.md) |  | [damoasda] |
+| [appendix-03-derivable-traits.md](https://github.com/rust-lang/book/blob/master/src/appendix-03-derivable-traits.md) | [appendix-03-derivable-traits.md](../blob/master/src/appendix-03-derivable-traits.md) |  | [damoasda] |
+| [appendix-04-useful-development-tools.md](https://github.com/rust-lang/book/blob/master/src/appendix-04-useful-development-tools.md) | [appendix-04-useful-development-tools.md](../blob/master/src/appendix-04-useful-development-tools.md) |  | [damoasda] |
+| [appendix-05-editions.md](https://github.com/rust-lang/book/blob/master/src/appendix-05-editions.md) | [appendix-05-editions.md](../blob/master/src/appendix-05-editions.md) |  | [damoasda] |
+| [appendix-06-translation.md](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md) | [appendix-06-translation.md](../blob/master/src/appendix-06-translation.md) |  | [damoasda] |
+| [appendix-07-nightly-rust.md](https://github.com/rust-lang/book/blob/master/src/appendix-07-nightly-rust.md) | [appendix-07-nightly-rust.md](../blob/master/src/appendix-07-nightly-rust.md) |  | [damoasda] |
 
 [damoasda]: https://github.com/damoasda/rustbook-de
 [pemistahl]: https://github.com/pemistahl/rustbook-de
