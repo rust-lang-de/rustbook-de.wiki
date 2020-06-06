@@ -1,9 +1,11 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
-Falls du mit der Übersetzung einer Seite beginnen möchtest,
-dann trage dich bitte mit einem Link zu deinem Repo ein.
+
+Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
+
+Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, damit Änderungen in der englischen Originaldatei später einfacher ermittelt und nachübersetzt werden können.
 
 | Englische Originaldatei auf rust-lang/book | Übersetzung | Letzte Aktualisierung | Aktueller Übersetzer |
-|--------------------------------------------|-------------|-----------------------|----------------------|
+|:-------------------------------------------|:------------|:---------------------:|:---------------------|
 | [SUMMARY.md](https://github.com/rust-lang/book/blob/master/src/SUMMARY.md) | [SUMMARY.md](../blob/master/src/SUMMARY.md) | 30.04.2020 | |
 | [title-page.md](https://github.com/rust-lang/book/blob/master/src/title-page.md) | [title-page.md](../blob/master/src/title-page.md) | 01.05.2020 | |
 | [foreword.md](https://github.com/rust-lang/book/blob/master/src/foreword.md) | [foreword.md](../blob/master/src/foreword.md) | 01.05.2020 | |
