@@ -19,7 +19,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch03-01-variables-and-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch03-01-variables-and-mutability.md) | [ch03-01-variables-and-mutability.md](../blob/master/src/ch03-01-variables-and-mutability.md) |  | [m-n-n] |
 | [ch03-02-data-types.md](https://github.com/rust-lang/book/blob/master/src/ch03-02-data-types.md) | [ch03-02-data-types.md](../blob/master/src/ch03-02-data-types.md) | 23.05.2020 | [a1lu] |
 | [ch03-03-how-functions-work.md](https://github.com/rust-lang/book/blob/master/src/ch03-03-how-functions-work.md) | [ch03-03-how-functions-work.md](../blob/master/src/ch03-03-how-functions-work.md) | 23.05.2020 | [a1lu] |
-| [ch03-04-comments.md](https://github.com/rust-lang/book/blob/master/src/ch03-04-comments.md) | [ch03-04-comments.md](../blob/master/src/ch03-04-comments.md) |  |  |
+| [ch03-04-comments.md](https://github.com/rust-lang/book/blob/master/src/ch03-04-comments.md) | [ch03-04-comments.md](../blob/master/src/ch03-04-comments.md) |  |[hpixpoke](https://github.com/Hpixpoke/rustbook-de)|
 | [ch03-05-control-flow.md](https://github.com/rust-lang/book/blob/master/src/ch03-05-control-flow.md) | [ch03-05-control-flow.md](../blob/master/src/ch03-05-control-flow.md) |  |  |
 | [ch04-00-understanding-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-00-understanding-ownership.md) | [ch04-00-understanding-ownership.md](../blob/master/src/ch04-00-understanding-ownership.md) | 17.05.2020 |  |
 | [ch04-01-what-is-ownership.md](https://github.com/rust-lang/book/blob/master/src/ch04-01-what-is-ownership.md) | [ch04-01-what-is-ownership.md](../blob/master/src/ch04-01-what-is-ownership.md) | 17.05.2020 |  |
