@@ -116,3 +116,4 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 [pemistahl]: https://github.com/pemistahl/rustbook-de
 [m-n-n]: https://github.com/m-n-n/rustbook-de
 [a1lu]: https://github.com/a1lu/rustbook-de
+[geri1701]: https://github.com/geri1701/rustbook-de
