@@ -25,6 +25,7 @@ heap             | dynamischer Speicher
 (im)mutable      | (un-)veränderlich
 iterators        | Iteratoren
 lifetime         | Lebensdauer
+linker           | Programmbinder
 listing          | Codeblock
 map              | assoziatives Datenfeld
 multi-threaded   | mehrsträngig
