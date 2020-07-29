@@ -64,7 +64,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch12-06-writing-to-stderr-instead-of-stdout.md](https://github.com/rust-lang/book/blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) | [ch12-06-writing-to-stderr-instead-of-stdout.md](../blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) |  |  |
 | [ch13-00-functional-features.md](https://github.com/rust-lang/book/blob/master/src/ch13-00-functional-features.md) | [ch13-00-functional-features.md](../blob/master/src/ch13-00-functional-features.md) |  |  [geri1701]|
 | [ch13-01-closures.md](https://github.com/rust-lang/book/blob/master/src/ch13-01-closures.md) | [ch13-01-closures.md](../blob/master/src/ch13-01-closures.md) |  | [geri1701] |
-| [ch13-02-iterators.md](https://github.com/rust-lang/book/blob/master/src/ch13-02-iterators.md) | [ch13-02-iterators.md](../blob/master/src/ch13-02-iterators.md) |  |  |
+| [ch13-02-iterators.md](https://github.com/rust-lang/book/blob/master/src/ch13-02-iterators.md) | [ch13-02-iterators.md](../blob/master/src/ch13-02-iterators.md) |  | [geri1701] |
 | [ch13-03-improving-our-io-project.md](https://github.com/rust-lang/book/blob/master/src/ch13-03-improving-our-io-project.md) | [ch13-03-improving-our-io-project.md](../blob/master/src/ch13-03-improving-our-io-project.md) |  |  |
 | [ch13-04-performance.md](https://github.com/rust-lang/book/blob/master/src/ch13-04-performance.md) | [ch13-04-performance.md](../blob/master/src/ch13-04-performance.md) |  |  |
 | [ch14-00-more-about-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-00-more-about-cargo.md) | [ch14-00-more-about-cargo.md](../blob/master/src/ch14-00-more-about-cargo.md) |  |  |
