@@ -13,7 +13,6 @@ closure          | Funktionsabschluss
 collection       | Kollektion
 compile          | kompilieren
 compile-time     | Kompilierzeit
-compiler         | Kompilierer
 crate            | Kiste
 debug            | Fehlersuche
 deref coercion   | automatische Umwandlung
