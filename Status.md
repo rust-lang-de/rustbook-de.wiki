@@ -67,7 +67,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch13-02-iterators.md](https://github.com/rust-lang/book/blob/master/src/ch13-02-iterators.md) | [ch13-02-iterators.md](../blob/master/src/ch13-02-iterators.md) | 01.08.2020 | [geri1701] |
 | [ch13-03-improving-our-io-project.md](https://github.com/rust-lang/book/blob/master/src/ch13-03-improving-our-io-project.md) | [ch13-03-improving-our-io-project.md](../blob/master/src/ch13-03-improving-our-io-project.md) |  | [geri1701] |
 | [ch13-04-performance.md](https://github.com/rust-lang/book/blob/master/src/ch13-04-performance.md) | [ch13-04-performance.md](../blob/master/src/ch13-04-performance.md) |  | [geri1701] |
-| [ch14-00-more-about-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-00-more-about-cargo.md) | [ch14-00-more-about-cargo.md](../blob/master/src/ch14-00-more-about-cargo.md) |  |  |
+| [ch14-00-more-about-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-00-more-about-cargo.md) | [ch14-00-more-about-cargo.md](../blob/master/src/ch14-00-more-about-cargo.md) |  | [geri1701] |
 | [ch14-01-release-profiles.md](https://github.com/rust-lang/book/blob/master/src/ch14-01-release-profiles.md) | [ch14-01-release-profiles.md](../blob/master/src/ch14-01-release-profiles.md) |  |  |
 | [ch14-02-publishing-to-crates-io.md](https://github.com/rust-lang/book/blob/master/src/ch14-02-publishing-to-crates-io.md) | [ch14-02-publishing-to-crates-io.md](../blob/master/src/ch14-02-publishing-to-crates-io.md) |  |  |
 | [ch14-03-cargo-workspaces.md](https://github.com/rust-lang/book/blob/master/src/ch14-03-cargo-workspaces.md) | [ch14-03-cargo-workspaces.md](../blob/master/src/ch14-03-cargo-workspaces.md) |  |  |
