@@ -72,8 +72,8 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch14-02-publishing-to-crates-io.md](https://github.com/rust-lang/book/blob/master/src/ch14-02-publishing-to-crates-io.md) | [ch14-02-publishing-to-crates-io.md](../blob/master/src/ch14-02-publishing-to-crates-io.md) | 08.08.2020 | [geri1701] |
 | [ch14-03-cargo-workspaces.md](https://github.com/rust-lang/book/blob/master/src/ch14-03-cargo-workspaces.md) | [ch14-03-cargo-workspaces.md](../blob/master/src/ch14-03-cargo-workspaces.md) | 15.08.2020 | [geri1701] |
 | [ch14-04-installing-binaries.md](https://github.com/rust-lang/book/blob/master/src/ch14-04-installing-binaries.md) | [ch14-04-installing-binaries.md](../blob/master/src/ch14-04-installing-binaries.md) | 15.08.2020 | [geri1701] |
-| [ch14-05-extending-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-05-extending-cargo.md) | [ch14-05-extending-cargo.md](../blob/master/src/ch14-05-extending-cargo.md) |  | [geri1701] |
-| [ch15-00-smart-pointers.md](https://github.com/rust-lang/book/blob/master/src/ch15-00-smart-pointers.md) | [ch15-00-smart-pointers.md](../blob/master/src/ch15-00-smart-pointers.md) |  |  |
+| [ch14-05-extending-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-05-extending-cargo.md) | [ch14-05-extending-cargo.md](../blob/master/src/ch14-05-extending-cargo.md) | 15.08.2020 | [geri1701] |
+| [ch15-00-smart-pointers.md](https://github.com/rust-lang/book/blob/master/src/ch15-00-smart-pointers.md) | [ch15-00-smart-pointers.md](../blob/master/src/ch15-00-smart-pointers.md) |  | [geri1701] |
 | [ch15-01-box.md](https://github.com/rust-lang/book/blob/master/src/ch15-01-box.md) | [ch15-01-box.md](../blob/master/src/ch15-01-box.md) |  |  |
 | [ch15-02-deref.md](https://github.com/rust-lang/book/blob/master/src/ch15-02-deref.md) | [ch15-02-deref.md](../blob/master/src/ch15-02-deref.md) |  |  |
 | [ch15-03-drop.md](https://github.com/rust-lang/book/blob/master/src/ch15-03-drop.md) | [ch15-03-drop.md](../blob/master/src/ch15-03-drop.md) |  |  |
