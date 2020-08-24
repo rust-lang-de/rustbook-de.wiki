@@ -1,5 +1,7 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
+Aktuell übersetzte Seiten: **60 %**
+
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
 Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, damit Änderungen in der englischen Originaldatei später einfacher ermittelt und nachübersetzt werden können.
