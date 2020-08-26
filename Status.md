@@ -111,7 +111,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [appendix-03-derivable-traits.md](https://github.com/rust-lang/book/blob/master/src/appendix-03-derivable-traits.md) | [appendix-03-derivable-traits.md](../blob/master/src/appendix-03-derivable-traits.md) | 05.06.2020 |  |
 | [appendix-04-useful-development-tools.md](https://github.com/rust-lang/book/blob/master/src/appendix-04-useful-development-tools.md) | [appendix-04-useful-development-tools.md](../blob/master/src/appendix-04-useful-development-tools.md) | 06.06.2020 |  |
 | [appendix-05-editions.md](https://github.com/rust-lang/book/blob/master/src/appendix-05-editions.md) | [appendix-05-editions.md](../blob/master/src/appendix-05-editions.md) | 06.06.2020 |  |
-| [appendix-06-translation.md](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md) | [appendix-06-translation.md](../blob/master/src/appendix-06-translation.md) | 06.06.2020 |  |
+| [appendix-06-translation.md](https://github.com/rust-lang/book/blob/master/src/appendix-06-translation.md) | [appendix-06-translation.md](../blob/master/src/appendix-06-translation.md) | 26.08.2020 |  |
 | [appendix-07-nightly-rust.md](https://github.com/rust-lang/book/blob/master/src/appendix-07-nightly-rust.md) | [appendix-07-nightly-rust.md](../blob/master/src/appendix-07-nightly-rust.md) | 06.06.2020 |  |
 
 [damoasda]: https://github.com/damoasda/rustbook-de
