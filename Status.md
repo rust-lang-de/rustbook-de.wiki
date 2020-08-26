@@ -52,7 +52,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch10-00-generics.md](https://github.com/rust-lang/book/blob/master/src/ch10-00-generics.md) | [ch10-00-generics.md](../blob/master/src/ch10-00-generics.md) | 31.05.2020 |  |
 | [ch10-01-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-01-syntax.md) | [ch10-01-syntax.md](../blob/master/src/ch10-01-syntax.md) | 31.05.2020 |  |
 | [ch10-02-traits.md](https://github.com/rust-lang/book/blob/master/src/ch10-02-traits.md) | [ch10-02-traits.md](../blob/master/src/ch10-02-traits.md) | 01.06.2020 |  |
-| [ch10-03-lifetime-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-03-lifetime-syntax.md) | [ch10-03-lifetime-syntax.md](../blob/master/src/ch10-03-lifetime-syntax.md) | 01.06.2020 |  |
+| [ch10-03-lifetime-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch10-03-lifetime-syntax.md) | [ch10-03-lifetime-syntax.md](../blob/master/src/ch10-03-lifetime-syntax.md) | 26.08.2020 |  |
 | [ch11-00-testing.md](https://github.com/rust-lang/book/blob/master/src/ch11-00-testing.md) | [ch11-00-testing.md](../blob/master/src/ch11-00-testing.md) | 03.06.2020 |  |
 | [ch11-01-writing-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-01-writing-tests.md) | [ch11-01-writing-tests.md](../blob/master/src/ch11-01-writing-tests.md) | 03.06.2020 |  |
 | [ch11-02-running-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-02-running-tests.md) | [ch11-02-running-tests.md](../blob/master/src/ch11-02-running-tests.md) | 03.06.2020 |  |
