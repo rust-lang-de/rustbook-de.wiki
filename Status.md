@@ -16,7 +16,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch01-01-installation.md](https://github.com/rust-lang/book/blob/master/src/ch01-01-installation.md) | [ch01-01-installation.md](../blob/master/src/ch01-01-installation.md) | 20.07.2020 | |
 | [ch01-02-hello-world.md](https://github.com/rust-lang/book/blob/master/src/ch01-02-hello-world.md) | [ch01-02-hello-world.md](../blob/master/src/ch01-02-hello-world.md) | 27.08.2020 |  |
 | [ch01-03-hello-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch01-03-hello-cargo.md) | [ch01-03-hello-cargo.md](../blob/master/src/ch01-03-hello-cargo.md) | 27.08.2020 |  |
-| [ch02-00-guessing-game-tutorial.md](https://github.com/rust-lang/book/blob/master/src/ch02-00-guessing-game-tutorial.md) | [ch02-00-guessing-game-tutorial.md](../blob/master/src/ch02-00-guessing-game-tutorial.md) |  |  |
+| [ch02-00-guessing-game-tutorial.md](https://github.com/rust-lang/book/blob/master/src/ch02-00-guessing-game-tutorial.md) | [ch02-00-guessing-game-tutorial.md](../blob/master/src/ch02-00-guessing-game-tutorial.md) |  | [damoasda] |
 | [ch03-00-common-programming-concepts.md](https://github.com/rust-lang/book/blob/master/src/ch03-00-common-programming-concepts.md) | [ch03-00-common-programming-concepts.md](../blob/master/src/ch03-00-common-programming-concepts.md) |  | [m-n-n] |
 | [ch03-01-variables-and-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch03-01-variables-and-mutability.md) | [ch03-01-variables-and-mutability.md](../blob/master/src/ch03-01-variables-and-mutability.md) |  | [m-n-n] |
 | [ch03-02-data-types.md](https://github.com/rust-lang/book/blob/master/src/ch03-02-data-types.md) | [ch03-02-data-types.md](../blob/master/src/ch03-02-data-types.md) | 23.05.2020 | |
