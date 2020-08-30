@@ -76,8 +76,8 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch14-04-installing-binaries.md](https://github.com/rust-lang/book/blob/master/src/ch14-04-installing-binaries.md) | [ch14-04-installing-binaries.md](../blob/master/src/ch14-04-installing-binaries.md) | 15.08.2020 | [geri1701] |
 | [ch14-05-extending-cargo.md](https://github.com/rust-lang/book/blob/master/src/ch14-05-extending-cargo.md) | [ch14-05-extending-cargo.md](../blob/master/src/ch14-05-extending-cargo.md) | 15.08.2020 | [geri1701] |
 | [ch15-00-smart-pointers.md](https://github.com/rust-lang/book/blob/master/src/ch15-00-smart-pointers.md) | [ch15-00-smart-pointers.md](../blob/master/src/ch15-00-smart-pointers.md) |  17.08.2020 | [geri1701] |
-| [ch15-01-box.md](https://github.com/rust-lang/book/blob/master/src/ch15-01-box.md) | [ch15-01-box.md](../blob/master/src/ch15-01-box.md) |  | [geri1701] |
-| [ch15-02-deref.md](https://github.com/rust-lang/book/blob/master/src/ch15-02-deref.md) | [ch15-02-deref.md](../blob/master/src/ch15-02-deref.md) |  |  |
+| [ch15-01-box.md](https://github.com/rust-lang/book/blob/master/src/ch15-01-box.md) | [ch15-01-box.md](../blob/master/src/ch15-01-box.md) | 30.08.2020 | [geri1701] |
+| [ch15-02-deref.md](https://github.com/rust-lang/book/blob/master/src/ch15-02-deref.md) | [ch15-02-deref.md](../blob/master/src/ch15-02-deref.md) |  | [geri1701] |
 | [ch15-03-drop.md](https://github.com/rust-lang/book/blob/master/src/ch15-03-drop.md) | [ch15-03-drop.md](../blob/master/src/ch15-03-drop.md) |  |  |
 | [ch15-04-rc.md](https://github.com/rust-lang/book/blob/master/src/ch15-04-rc.md) | [ch15-04-rc.md](../blob/master/src/ch15-04-rc.md) |  |  |
 | [ch15-05-interior-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch15-05-interior-mutability.md) | [ch15-05-interior-mutability.md](../blob/master/src/ch15-05-interior-mutability.md) |  |  |
