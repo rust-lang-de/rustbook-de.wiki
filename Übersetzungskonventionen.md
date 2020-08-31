@@ -20,7 +20,7 @@ enum             | Aufzählung
 garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
 hash map         | Hashtabelle
-heap             | dynamischer Speicher
+heap             | Haldenspeicher
 (im)mutable      | (un-)veränderlich
 iterators        | Iteratoren
 lifetime         | Lebensdauer
