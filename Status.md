@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **69 %**
+Aktuell übersetzte Seiten: **71 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -91,7 +91,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch17-01-what-is-oo.md](https://github.com/rust-lang/book/blob/master/src/ch17-01-what-is-oo.md) | [ch17-01-what-is-oo.md](../blob/master/src/ch17-01-what-is-oo.md) | 31.08.2020 |  |
 | [ch17-02-trait-objects.md](https://github.com/rust-lang/book/blob/master/src/ch17-02-trait-objects.md) | [ch17-02-trait-objects.md](../blob/master/src/ch17-02-trait-objects.md) | 02.09.2020 |  |
 | [ch17-03-oo-design-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch17-03-oo-design-patterns.md) | [ch17-03-oo-design-patterns.md](../blob/master/src/ch17-03-oo-design-patterns.md) | 03.09.2020 |  |
-| [ch18-00-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-00-patterns.md) | [ch18-00-patterns.md](../blob/master/src/ch18-00-patterns.md) |  | [damoasda] |
+| [ch18-00-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-00-patterns.md) | [ch18-00-patterns.md](../blob/master/src/ch18-00-patterns.md) | 04.09.2020 |  |
 | [ch18-01-all-the-places-for-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-01-all-the-places-for-patterns.md) | [ch18-01-all-the-places-for-patterns.md](../blob/master/src/ch18-01-all-the-places-for-patterns.md) |  | [damoasda] |
 | [ch18-02-refutability.md](https://github.com/rust-lang/book/blob/master/src/ch18-02-refutability.md) | [ch18-02-refutability.md](../blob/master/src/ch18-02-refutability.md) |  | [damoasda] |
 | [ch18-03-pattern-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch18-03-pattern-syntax.md) | [ch18-03-pattern-syntax.md](../blob/master/src/ch18-03-pattern-syntax.md) |  | [damoasda] |
