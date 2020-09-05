@@ -92,7 +92,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch17-02-trait-objects.md](https://github.com/rust-lang/book/blob/master/src/ch17-02-trait-objects.md) | [ch17-02-trait-objects.md](../blob/master/src/ch17-02-trait-objects.md) | 02.09.2020 |  |
 | [ch17-03-oo-design-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch17-03-oo-design-patterns.md) | [ch17-03-oo-design-patterns.md](../blob/master/src/ch17-03-oo-design-patterns.md) | 03.09.2020 |  |
 | [ch18-00-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-00-patterns.md) | [ch18-00-patterns.md](../blob/master/src/ch18-00-patterns.md) | 04.09.2020 |  |
-| [ch18-01-all-the-places-for-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-01-all-the-places-for-patterns.md) | [ch18-01-all-the-places-for-patterns.md](../blob/master/src/ch18-01-all-the-places-for-patterns.md) |  | [damoasda] |
+| [ch18-01-all-the-places-for-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-01-all-the-places-for-patterns.md) | [ch18-01-all-the-places-for-patterns.md](../blob/master/src/ch18-01-all-the-places-for-patterns.md) | 05.09.2020 |  |
 | [ch18-02-refutability.md](https://github.com/rust-lang/book/blob/master/src/ch18-02-refutability.md) | [ch18-02-refutability.md](../blob/master/src/ch18-02-refutability.md) |  | [damoasda] |
 | [ch18-03-pattern-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch18-03-pattern-syntax.md) | [ch18-03-pattern-syntax.md](../blob/master/src/ch18-03-pattern-syntax.md) |  | [damoasda] |
 | [ch19-00-advanced-features.md](https://github.com/rust-lang/book/blob/master/src/ch19-00-advanced-features.md) | [ch19-00-advanced-features.md](../blob/master/src/ch19-00-advanced-features.md) |  |  |
