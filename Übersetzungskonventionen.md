@@ -43,6 +43,7 @@ structs          | Strukturen
 thread           | Strang
 trait            | Merkmal
 trait bound      | Merkmalsabgrenzung
+trait objects    | Merkmalsobjekte
 unsafe           | unsicher
 vector           | Vektor
 you              | du / man
