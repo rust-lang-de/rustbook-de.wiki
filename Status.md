@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **75 %**
+Aktuell übersetzte Seiten: **77 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -58,7 +58,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch11-02-running-tests.md](https://github.com/rust-lang/book/blob/master/src/ch11-02-running-tests.md) | [ch11-02-running-tests.md](../blob/master/src/ch11-02-running-tests.md) | 03.06.2020 |  |
 | [ch11-03-test-organization.md](https://github.com/rust-lang/book/blob/master/src/ch11-03-test-organization.md) | [ch11-03-test-organization.md](../blob/master/src/ch11-03-test-organization.md) | 03.06.2020 |  |
 | [ch12-00-an-io-project.md](https://github.com/rust-lang/book/blob/master/src/ch12-00-an-io-project.md) | [ch12-00-an-io-project.md](../blob/master/src/ch12-00-an-io-project.md) | 06.09.2020 |  |
-| [ch12-01-accepting-command-line-arguments.md](https://github.com/rust-lang/book/blob/master/src/ch12-01-accepting-command-line-arguments.md) | [ch12-01-accepting-command-line-arguments.md](../blob/master/src/ch12-01-accepting-command-line-arguments.md) |  | [damoasda] |
+| [ch12-01-accepting-command-line-arguments.md](https://github.com/rust-lang/book/blob/master/src/ch12-01-accepting-command-line-arguments.md) | [ch12-01-accepting-command-line-arguments.md](../blob/master/src/ch12-01-accepting-command-line-arguments.md) | 06.09.2020 |  |
 | [ch12-02-reading-a-file.md](https://github.com/rust-lang/book/blob/master/src/ch12-02-reading-a-file.md) | [ch12-02-reading-a-file.md](../blob/master/src/ch12-02-reading-a-file.md) |  | [damoasda] |
 | [ch12-03-improving-error-handling-and-modularity.md](https://github.com/rust-lang/book/blob/master/src/ch12-03-improving-error-handling-and-modularity.md) | [ch12-03-improving-error-handling-and-modularity.md](../blob/master/src/ch12-03-improving-error-handling-and-modularity.md) |  | [damoasda] |
 | [ch12-04-testing-the-librarys-functionality.md](https://github.com/rust-lang/book/blob/master/src/ch12-04-testing-the-librarys-functionality.md) | [ch12-04-testing-the-librarys-functionality.md](../blob/master/src/ch12-04-testing-the-librarys-functionality.md) |  | [damoasda] |
