@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **79 %**
+Aktuell übersetzte Seiten: **82 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -61,9 +61,9 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch12-01-accepting-command-line-arguments.md](https://github.com/rust-lang/book/blob/master/src/ch12-01-accepting-command-line-arguments.md) | [ch12-01-accepting-command-line-arguments.md](../blob/master/src/ch12-01-accepting-command-line-arguments.md) | 06.09.2020 |  |
 | [ch12-02-reading-a-file.md](https://github.com/rust-lang/book/blob/master/src/ch12-02-reading-a-file.md) | [ch12-02-reading-a-file.md](../blob/master/src/ch12-02-reading-a-file.md) | 06.09.2020 |  |
 | [ch12-03-improving-error-handling-and-modularity.md](https://github.com/rust-lang/book/blob/master/src/ch12-03-improving-error-handling-and-modularity.md) | [ch12-03-improving-error-handling-and-modularity.md](../blob/master/src/ch12-03-improving-error-handling-and-modularity.md) | 07.09.2020 |  |
-| [ch12-04-testing-the-librarys-functionality.md](https://github.com/rust-lang/book/blob/master/src/ch12-04-testing-the-librarys-functionality.md) | [ch12-04-testing-the-librarys-functionality.md](../blob/master/src/ch12-04-testing-the-librarys-functionality.md) |  | [damoasda] |
-| [ch12-05-working-with-environment-variables.md](https://github.com/rust-lang/book/blob/master/src/ch12-05-working-with-environment-variables.md) | [ch12-05-working-with-environment-variables.md](../blob/master/src/ch12-05-working-with-environment-variables.md) |  | [damoasda] |
-| [ch12-06-writing-to-stderr-instead-of-stdout.md](https://github.com/rust-lang/book/blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) | [ch12-06-writing-to-stderr-instead-of-stdout.md](../blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) |  | [damoasda] |
+| [ch12-04-testing-the-librarys-functionality.md](https://github.com/rust-lang/book/blob/master/src/ch12-04-testing-the-librarys-functionality.md) | [ch12-04-testing-the-librarys-functionality.md](../blob/master/src/ch12-04-testing-the-librarys-functionality.md) | 08.09.2020 |  |
+| [ch12-05-working-with-environment-variables.md](https://github.com/rust-lang/book/blob/master/src/ch12-05-working-with-environment-variables.md) | [ch12-05-working-with-environment-variables.md](../blob/master/src/ch12-05-working-with-environment-variables.md) | 08.09.2020 |  |
+| [ch12-06-writing-to-stderr-instead-of-stdout.md](https://github.com/rust-lang/book/blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) | [ch12-06-writing-to-stderr-instead-of-stdout.md](../blob/master/src/ch12-06-writing-to-stderr-instead-of-stdout.md) | 08.09.2020 |  |
 | [ch13-00-functional-features.md](https://github.com/rust-lang/book/blob/master/src/ch13-00-functional-features.md) | [ch13-00-functional-features.md](../blob/master/src/ch13-00-functional-features.md) | 30.07.2020 | |
 | [ch13-01-closures.md](https://github.com/rust-lang/book/blob/master/src/ch13-01-closures.md) | [ch13-01-closures.md](../blob/master/src/ch13-01-closures.md) | 30.07.2020 |  |
 | [ch13-02-iterators.md](https://github.com/rust-lang/book/blob/master/src/ch13-02-iterators.md) | [ch13-02-iterators.md](../blob/master/src/ch13-02-iterators.md) | 01.08.2020 |  |
