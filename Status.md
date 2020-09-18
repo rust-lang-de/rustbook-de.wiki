@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **82 %**
+Aktuell übersetzte Seiten: **84 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -95,7 +95,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch18-01-all-the-places-for-patterns.md](https://github.com/rust-lang/book/blob/master/src/ch18-01-all-the-places-for-patterns.md) | [ch18-01-all-the-places-for-patterns.md](../blob/master/src/ch18-01-all-the-places-for-patterns.md) | 05.09.2020 |  |
 | [ch18-02-refutability.md](https://github.com/rust-lang/book/blob/master/src/ch18-02-refutability.md) | [ch18-02-refutability.md](../blob/master/src/ch18-02-refutability.md) | 05.09.2020 |  |
 | [ch18-03-pattern-syntax.md](https://github.com/rust-lang/book/blob/master/src/ch18-03-pattern-syntax.md) | [ch18-03-pattern-syntax.md](../blob/master/src/ch18-03-pattern-syntax.md) | 06.09.2020 |  |
-| [ch19-00-advanced-features.md](https://github.com/rust-lang/book/blob/master/src/ch19-00-advanced-features.md) | [ch19-00-advanced-features.md](../blob/master/src/ch19-00-advanced-features.md) |  | [damoasda] |
+| [ch19-00-advanced-features.md](https://github.com/rust-lang/book/blob/master/src/ch19-00-advanced-features.md) | [ch19-00-advanced-features.md](../blob/master/src/ch19-00-advanced-features.md) | 18.09.2020 |  |
 | [ch19-01-unsafe-rust.md](https://github.com/rust-lang/book/blob/master/src/ch19-01-unsafe-rust.md) | [ch19-01-unsafe-rust.md](../blob/master/src/ch19-01-unsafe-rust.md) |  | [damoasda] |
 | [ch19-03-advanced-traits.md](https://github.com/rust-lang/book/blob/master/src/ch19-03-advanced-traits.md) | [ch19-03-advanced-traits.md](../blob/master/src/ch19-03-advanced-traits.md) |  | [damoasda] |
 | [ch19-04-advanced-types.md](https://github.com/rust-lang/book/blob/master/src/ch19-04-advanced-types.md) | [ch19-04-advanced-types.md](../blob/master/src/ch19-04-advanced-types.md) |  | [damoasda] |
