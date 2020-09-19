@@ -17,6 +17,7 @@ crate            | Kiste
 debug            | Fehlersuche
 deref coercion   | automatische Umwandlung
 enum             | Aufzählung
+feature          | Funktionalität
 garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
 hash map         | Hashtabelle
