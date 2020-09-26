@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **90 %**
+Aktuell übersetzte Seiten: **91 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -103,7 +103,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch19-06-macros.md](https://github.com/rust-lang/book/blob/master/src/ch19-06-macros.md) | [ch19-06-macros.md](../blob/master/src/ch19-06-macros.md) | 20.09.2020 |  |
 | [ch20-00-final-project-a-web-server.md](https://github.com/rust-lang/book/blob/master/src/ch20-00-final-project-a-web-server.md) | [ch20-00-final-project-a-web-server.md](../blob/master/src/ch20-00-final-project-a-web-server.md) | 26.09.2020 |  |
 | [ch20-01-single-threaded.md](https://github.com/rust-lang/book/blob/master/src/ch20-01-single-threaded.md) | [ch20-01-single-threaded.md](../blob/master/src/ch20-01-single-threaded.md) | 20.09.2020 |  |
-| [ch20-02-multithreaded.md](https://github.com/rust-lang/book/blob/master/src/ch20-02-multithreaded.md) | [ch20-02-multithreaded.md](../blob/master/src/ch20-02-multithreaded.md) |  | [damoasda] |
+| [ch20-02-multithreaded.md](https://github.com/rust-lang/book/blob/master/src/ch20-02-multithreaded.md) | [ch20-02-multithreaded.md](../blob/master/src/ch20-02-multithreaded.md) | 26.09.2020 |  |
 | [ch20-03-graceful-shutdown-and-cleanup.md](https://github.com/rust-lang/book/blob/master/src/ch20-03-graceful-shutdown-and-cleanup.md) | [ch20-03-graceful-shutdown-and-cleanup.md](../blob/master/src/ch20-03-graceful-shutdown-and-cleanup.md) |  | [damoasda] |
 | [appendix-00.md](https://github.com/rust-lang/book/blob/master/src/appendix-00.md) | [appendix-00.md](../blob/master/src/appendix-00.md) | 05.06.2020 |  |
 | [appendix-01-keywords.md](https://github.com/rust-lang/book/blob/master/src/appendix-01-keywords.md) | [appendix-01-keywords.md](../blob/master/src/appendix-01-keywords.md) | 05.06.2020 |  |
