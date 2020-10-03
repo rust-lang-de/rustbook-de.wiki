@@ -85,7 +85,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch16-00-concurrency.md](https://github.com/rust-lang/book/blob/master/src/ch16-00-concurrency.md) | [ch16-00-concurrency.md](../blob/master/src/ch16-00-concurrency.md) | 03.10.2020 |  |
 | [ch16-01-threads.md](https://github.com/rust-lang/book/blob/master/src/ch16-01-threads.md) | [ch16-01-threads.md](../blob/master/src/ch16-01-threads.md) | 03.10.2020 |  |
 | [ch16-02-message-passing.md](https://github.com/rust-lang/book/blob/master/src/ch16-02-message-passing.md) | [ch16-02-message-passing.md](../blob/master/src/ch16-02-message-passing.md) | 03.10.2020 |  |
-| [ch16-03-shared-state.md](https://github.com/rust-lang/book/blob/master/src/ch16-03-shared-state.md) | [ch16-03-shared-state.md](../blob/master/src/ch16-03-shared-state.md) |  | [damoasda] |
+| [ch16-03-shared-state.md](https://github.com/rust-lang/book/blob/master/src/ch16-03-shared-state.md) | [ch16-03-shared-state.md](../blob/master/src/ch16-03-shared-state.md) | 03.10.2020 |  |
 | [ch16-04-extensible-concurrency-sync-and-send.md](https://github.com/rust-lang/book/blob/master/src/ch16-04-extensible-concurrency-sync-and-send.md) | [ch16-04-extensible-concurrency-sync-and-send.md](../blob/master/src/ch16-04-extensible-concurrency-sync-and-send.md) |  | [damoasda] |
 | [ch17-00-oop.md](https://github.com/rust-lang/book/blob/master/src/ch17-00-oop.md) | [ch17-00-oop.md](../blob/master/src/ch17-00-oop.md) | 31.08.2020 |  |
 | [ch17-01-what-is-oo.md](https://github.com/rust-lang/book/blob/master/src/ch17-01-what-is-oo.md) | [ch17-01-what-is-oo.md](../blob/master/src/ch17-01-what-is-oo.md) | 31.08.2020 |  |
