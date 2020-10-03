@@ -35,6 +35,7 @@ owned            | aneigenbar (Typ)
 panics           | bricht (das Programm) ab
 pattern          | Muster
 pattern matching | Musterabgleich
+race condition   | Wettlaufsituation
 range            | Reihe
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
