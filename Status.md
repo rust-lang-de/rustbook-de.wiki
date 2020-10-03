@@ -1,6 +1,6 @@
 Diese Seite ist dazu gedacht den Übersetzungsfortschritt zu verfolgen.
 
-Aktuell übersetzte Seiten: **94 %**
+Aktuell übersetzte Seiten: **95 %**
 
 Wenn du mit der Übersetzung einer Seite beginnen möchtest, dann trage dich bitte in die Spalte **„Aktueller Übersetzer“** mit einem Link zu deinem Repository-Fork ein.
 
@@ -84,7 +84,7 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch15-06-reference-cycles.md](https://github.com/rust-lang/book/blob/master/src/ch15-06-reference-cycles.md) | [ch15-06-reference-cycles.md](../blob/master/src/ch15-06-reference-cycles.md) |  |  |
 | [ch16-00-concurrency.md](https://github.com/rust-lang/book/blob/master/src/ch16-00-concurrency.md) | [ch16-00-concurrency.md](../blob/master/src/ch16-00-concurrency.md) | 03.10.2020 |  |
 | [ch16-01-threads.md](https://github.com/rust-lang/book/blob/master/src/ch16-01-threads.md) | [ch16-01-threads.md](../blob/master/src/ch16-01-threads.md) | 03.10.2020 |  |
-| [ch16-02-message-passing.md](https://github.com/rust-lang/book/blob/master/src/ch16-02-message-passing.md) | [ch16-02-message-passing.md](../blob/master/src/ch16-02-message-passing.md) |  | [damoasda] |
+| [ch16-02-message-passing.md](https://github.com/rust-lang/book/blob/master/src/ch16-02-message-passing.md) | [ch16-02-message-passing.md](../blob/master/src/ch16-02-message-passing.md) | 03.10.2020 |  |
 | [ch16-03-shared-state.md](https://github.com/rust-lang/book/blob/master/src/ch16-03-shared-state.md) | [ch16-03-shared-state.md](../blob/master/src/ch16-03-shared-state.md) |  | [damoasda] |
 | [ch16-04-extensible-concurrency-sync-and-send.md](https://github.com/rust-lang/book/blob/master/src/ch16-04-extensible-concurrency-sync-and-send.md) | [ch16-04-extensible-concurrency-sync-and-send.md](../blob/master/src/ch16-04-extensible-concurrency-sync-and-send.md) |  | [damoasda] |
 | [ch17-00-oop.md](https://github.com/rust-lang/book/blob/master/src/ch17-00-oop.md) | [ch17-00-oop.md](../blob/master/src/ch17-00-oop.md) | 31.08.2020 |  |
