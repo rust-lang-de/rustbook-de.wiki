@@ -79,8 +79,8 @@ Die Spalte **„Letzte Aktualisierung“** gibt das Datum der Übersetzung an, d
 | [ch15-01-box.md](https://github.com/rust-lang/book/blob/master/src/ch15-01-box.md) | [ch15-01-box.md](../blob/master/src/ch15-01-box.md) | 30.08.2020 | |
 | [ch15-02-deref.md](https://github.com/rust-lang/book/blob/master/src/ch15-02-deref.md) | [ch15-02-deref.md](../blob/master/src/ch15-02-deref.md) | 05.09.2020 |  |
 | [ch15-03-drop.md](https://github.com/rust-lang/book/blob/master/src/ch15-03-drop.md) | [ch15-03-drop.md](../blob/master/src/ch15-03-drop.md) | 13.09.2020 |  |
-| [ch15-04-rc.md](https://github.com/rust-lang/book/blob/master/src/ch15-04-rc.md) | [ch15-04-rc.md](../blob/master/src/ch15-04-rc.md) | |  [geri1701]|
-| [ch15-05-interior-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch15-05-interior-mutability.md) | [ch15-05-interior-mutability.md](../blob/master/src/ch15-05-interior-mutability.md) |  |  |
+| [ch15-04-rc.md](https://github.com/rust-lang/book/blob/master/src/ch15-04-rc.md) | [ch15-04-rc.md](../blob/master/src/ch15-04-rc.md) | 04.10.2020 |  |
+| [ch15-05-interior-mutability.md](https://github.com/rust-lang/book/blob/master/src/ch15-05-interior-mutability.md) | [ch15-05-interior-mutability.md](../blob/master/src/ch15-05-interior-mutability.md) |  | [geri1701] |
 | [ch15-06-reference-cycles.md](https://github.com/rust-lang/book/blob/master/src/ch15-06-reference-cycles.md) | [ch15-06-reference-cycles.md](../blob/master/src/ch15-06-reference-cycles.md) |  |  |
 | [ch16-00-concurrency.md](https://github.com/rust-lang/book/blob/master/src/ch16-00-concurrency.md) | [ch16-00-concurrency.md](../blob/master/src/ch16-00-concurrency.md) | 03.10.2020 |  |
 | [ch16-01-threads.md](https://github.com/rust-lang/book/blob/master/src/ch16-01-threads.md) | [ch16-01-threads.md](../blob/master/src/ch16-01-threads.md) | 03.10.2020 |  |
