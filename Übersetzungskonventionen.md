@@ -29,6 +29,7 @@ lifetime         | Lebensdauer
 linker           | Programmbinder
 listing          | Codeblock
 map              | assoziatives Datenfeld
+match guard      | Abgleichsbedingung
 multi-threaded   | mehrsträngig
 ownership        | Eigentümerschaft
 owned            | aneigenbar (Typ)
