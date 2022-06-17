@@ -48,6 +48,7 @@ thread           | Strang
 trait            | Merkmal
 trait bound      | Merkmalsabgrenzung
 trait objects    | Merkmalsobjekte
+unit tests       | Modultests
 unsafe           | unsicher
 vector           | Vektor
 you              | du / man
