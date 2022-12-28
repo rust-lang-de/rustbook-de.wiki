@@ -23,7 +23,7 @@ garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
 hash map         | Hashtabelle
 heap             | Haldenspeicher
-(im)mutable      | (un-)veränderlich
+(im)mutable      | (un-)veränderbar
 iterators        | Iteratoren
 lifetime         | Lebensdauer
 linker           | Programmbinder
