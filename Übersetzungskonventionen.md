@@ -38,6 +38,7 @@ pattern          | Muster
 pattern matching | Musterabgleich
 race condition   | Wettlaufsituation
 range            | Reihe
+shadow           | verschatten
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
 slice            | Anteilstyp
