@@ -28,6 +28,7 @@ iterators        | Iteratoren
 lifetime         | Lebensdauer
 linker           | Programmbinder
 listing          | Codeblock
+maintainer       | Entwickler (Betreuer klingt sperrig)
 map              | assoziatives Datenfeld
 match guard      | Abgleichsbedingung
 multi-threaded   | mehrsträngig
