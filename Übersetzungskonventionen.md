@@ -4,6 +4,7 @@ Des Weiteren gelten die nachfolgenden Übersetzungen als ungefähre Richtlinien.
 
 Englisch         | Deutsch
 ---------------- | -------------
+backtrace        | Aufrufhistorie
 binding          | Bindung
 borrow checker   | Ausleihenprüfer
 borrowing        | Ausleihen
