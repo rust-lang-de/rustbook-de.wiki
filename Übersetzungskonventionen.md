@@ -18,6 +18,7 @@ concurrent       | nebenläufig
 crate            | Kiste
 debug            | Fehlersuche
 deref coercion   | automatische Umwandlung
+drop             | aufräumen (Speicher)
 enum             | Aufzählung
 feature          | Funktionalität
 garbage collector | automatische Speicherbereinigung
