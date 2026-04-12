@@ -10,7 +10,7 @@ borrow checker   | Ausleihenprüfer
 borrowing        | Ausleihen
 bound check      | Beschränkungsprüfung
 build            | bauen, Bauvorgang
-closure          | Funktionsabschluss
+closure          | Closure (Funktionsabschluss)
 collection       | Kollektion
 compile          | kompilieren
 compile-time     | Kompilierzeit
@@ -49,9 +49,9 @@ stack            | Stack (Stapelspeicher)
 string           | Zeichenkette
 structs          | Strukturen
 thread           | Strang
-trait            | Merkmal
-trait bound      | Merkmalsabgrenzung
-trait objects    | Merkmalsobjekte
+trait            | Trait (Merkmal)
+trait bound      | Trait Bound
+trait objects    | Trait-Objekte
 unit tests       | Modultests
 unsafe           | unsicher
 vector           | Vektor
