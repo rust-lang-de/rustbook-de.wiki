@@ -24,7 +24,7 @@ feature          | Funktionalität
 garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
 hash map         | Hashtabelle
-heap             | Haldenspeicher
+heap             | Heap (Haldenspeicher)
 (im)mutable      | (un-)veränderbar
 iterators        | Iteratoren
 lifetime         | Lebensdauer
@@ -45,7 +45,7 @@ shadow           | verschatten
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
 slice            | Anteilstyp
-stack            | Stapelspeicher
+stack            | Stack (Stapelspeicher)
 string           | Zeichenkette
 structs          | Strukturen
 thread           | Strang
