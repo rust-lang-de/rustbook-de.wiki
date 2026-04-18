@@ -6,16 +6,15 @@ Englisch         | Deutsch
 ---------------- | -------------
 backtrace        | Aufrufhistorie
 binding          | Bindung
-borrow checker   | Ausleihenprüfer
-borrowing        | Ausleihen
-bound check      | Beschränkungsprüfung
+borrow checker   | Borrow Checker
+borrowing        | Borrowing
 build            | bauen, Bauvorgang
-closure          | Closure (Funktionsabschluss)
+closure          | Closure
 collection       | Kollektion
 compile          | kompilieren
 compile-time     | Kompilierzeit
 concurrent       | nebenläufig
-crate            | Kiste
+crate            | Crate
 debug            | Fehlersuche
 deref coercion   | automatische Umwandlung
 drop             | aufräumen (Speicher)
@@ -24,12 +23,12 @@ feature          | Funktionalität
 garbage collector | automatische Speicherbereinigung
 generics         | generische Datentypen
 hash map         | Hashtabelle
-heap             | Heap (Haldenspeicher)
+heap             | Heap
 (im)mutable      | (un-)veränderbar
 iterators        | Iteratoren
 lifetime         | Lebensdauer
 linker           | Programmbinder
-listing          | Codeblock
+listing          | Listing
 maintainer       | Entwickler (Betreuer klingt sperrig)
 map              | assoziatives Datenfeld
 match guard      | Abgleichsbedingung
@@ -39,17 +38,17 @@ owned            | aneigenbar (Typ)
 panics           | bricht (das Programm) ab
 pattern          | Muster
 pattern matching | Musterabgleich
-race condition   | Wettlaufsituation
+race condition   | Race Condition
 range            | Reihe
 shadow           | verschatten
 scope            | Gültigkeitsbereich
 single-threaded  | einsträngig
 slice            | Anteilstyp
-stack            | Stack (Stapelspeicher)
+stack            | Stack
 string           | Zeichenkette
 structs          | Strukturen
 thread           | Strang
-trait            | Trait (Merkmal)
+trait            | Trait
 trait bound      | Trait Bound
 trait objects    | Trait-Objekte
 unit tests       | Modultests
