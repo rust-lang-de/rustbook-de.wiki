@@ -33,7 +33,7 @@ maintainer       | Entwickler (Betreuer klingt sperrig)
 map              | assoziatives Datenfeld
 match guard      | Abgleichsbedingung
 multi-threaded   | multi-threaded
-ownership        | Eigentümerschaft
+ownership        | Eigentum / Eigentümerschaft
 owned            | aneigenbar (Typ)
 panics           | bricht (das Programm) ab
 pattern          | Muster
