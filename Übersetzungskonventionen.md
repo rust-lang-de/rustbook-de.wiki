@@ -27,31 +27,31 @@ heap             | Heap
 (im)mutable      | (un-)veränderbar
 iterators        | Iteratoren
 lifetime         | Lebensdauer
-linker           | Programmbinder
+linker           | Linker
 listing          | Listing
 maintainer       | Entwickler (Betreuer klingt sperrig)
 map              | assoziatives Datenfeld
 match guard      | Abgleichsbedingung
-multi-threaded   | mehrsträngig
+multi-threaded   | multi-threaded
 ownership        | Eigentümerschaft
 owned            | aneigenbar (Typ)
 panics           | bricht (das Programm) ab
 pattern          | Muster
-pattern matching | Musterabgleich
+pattern matching | Pattern Matching
 race condition   | Race Condition
 range            | Reihe
 shadow           | verschatten
 scope            | Gültigkeitsbereich
-single-threaded  | einsträngig
-slice            | Anteilstyp
+single-threaded  | single-threaded
+slice            | Slice
 stack            | Stack
-string           | Zeichenkette
+string           | String
 structs          | Strukturen
-thread           | Strang
+thread           | Thread
 trait            | Trait
 trait bound      | Trait Bound
 trait objects    | Trait-Objekte
 unit tests       | Modultests
-unsafe           | unsicher
+unsafe           | unsafe / unsicher
 vector           | Vektor
 you              | du / man
